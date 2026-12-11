@@ -8,10 +8,14 @@
 <link rel="canonical" href="https://wifimonitor.app/wifi-lento-en-mi-pc/">
 <link rel="alternate" hreflang="es" href="https://wifimonitor.app/wifi-lento-en-mi-pc/">
 <link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/wifi-slow-on-my-pc/">
+<link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/wifi-lento-no-meu-pc/">
+<link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/wifi-lent-sur-mon-pc/">
+<link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wlan-langsam-am-pc/">
+<link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/wifi-lento-sul-mio-pc/">
 <link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/wifi-lento-en-mi-pc/">
 <meta name="theme-color" content="#0a0f1a">
 <link rel="icon" href="/assets/icono.png" type="image/png">
-<link rel="stylesheet" href="/assets/guia.css">
+<link rel="stylesheet" href="/assets/guia.css?v=20261211b">
 
 <meta property="og:type" content="article">
 <meta property="og:locale" content="es_LA">
@@ -130,7 +134,17 @@
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/icono.png" alt="">WiFi Monitor</a>
     <div class="hdr-r">
-      <a class="idioma" href="/en/wifi-slow-on-my-pc/" hreflang="en">EN</a>
+      <details class="lang">
+        <summary>ES<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul>
+        <li><a href="https://wifimonitor.app/wifi-lento-en-mi-pc/" hreflang="es" aria-current="page">Español</a></li>
+        <li><a href="https://wifimonitor.app/en/wifi-slow-on-my-pc/" hreflang="en">English</a></li>
+        <li><a href="https://wifimonitor.app/pt/wifi-lento-no-meu-pc/" hreflang="pt">Português</a></li>
+        <li><a href="https://wifimonitor.app/fr/wifi-lent-sur-mon-pc/" hreflang="fr">Français</a></li>
+        <li><a href="https://wifimonitor.app/de/wlan-langsam-am-pc/" hreflang="de">Deutsch</a></li>
+        <li><a href="https://wifimonitor.app/it/wifi-lento-sul-mio-pc/" hreflang="it">Italiano</a></li>
+        </ul>
+      </details>
       <a class="btn sm" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener"><span class="long">Instalar gratis desde la Store</span><span class="short">Store</span></a>
     </div>
   </div>
@@ -139,13 +153,17 @@
 <main>
   <div class="wrap">
     <article>
-      <nav class="crumbs" aria-label="Ruta"><a href="/">WiFi Monitor</a><span>›</span>Guías<span>›</span>WiFi lento solo en mi PC: cómo saber si el problema es la re</nav>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">WiFi Monitor</a><span>›</span>Guías<span>›</span>WiFi lento solo en mi PC: cómo saber si el problema es la red o el equipo</nav>
       <h1>WiFi lento solo en mi PC: cómo saber si el problema es la red o el equipo</h1>
       <p class="lead">Si el celular navega bien al lado de la PC y la PC va a tirones, el problema no es tu internet. Si los dos van mal, el problema sí está en la red o en el proveedor. Distinguirlo bien ahorra llamadas inútiles y compras peores.</p>
-      <p class="meta">Actualizado: diciembre de 2026 · 7 min</p>
+      <p class="meta">Actualizado: diciembre de 2026 · 7 min de lectura</p>
       <div class="answer"><p><b>En corto:</b> mide con la PC y con el celular en el mismo sitio y a la misma hora. Si el celular va bien y la PC no, el cuello de botella está en el equipo (adaptador, banda, controlador o fondo). Si ambos van mal, está en la red: canal, módem, cobertura o el plan contratado.</p>
 <p>La barra de señal de Windows no mide velocidad: mide potencia de señal. Un 80 % de barra con un canal saturado puede dar 3 Mbps reales.</p></div>
-      
+      <figure>
+  <img src="/assets/captura-velocidad.jpg" alt="Test de velocidad con descarga, subida y latencia" loading="lazy">
+  <figcaption>El test mide descarga, subida y latencia: la latencia explica los cortes mejor que los Mbps.</figcaption>
+</figure>
+
 <h2>La prueba de los dos minutos que separa los dos casos</h2>
 <div class="steps">
   <div class="step"><b class="n">1</b><div><h3>Mide en la PC, por wifi</h3><p>Test de descarga, subida y latencia, sin otras descargas abiertas. Anota los tres números, no solo la descarga.</p></div></div>
@@ -198,12 +216,11 @@
   <p><b>Lo que la app mide y lo que no:</b> mide la velocidad de tu conexión desde la PC, la latencia y el comportamiento de tu red wifi, y guarda el tráfico de tu conexión (no el de cada aparato por separado). No hace tests de cobertura por habitación ni diagnostica el cableado de la casa. Y es una app de escritorio para Windows: no corrige el problema por ti, te dice dónde está para que lo corrijas en el sitio correcto.</p>
 </div>
 
-      
 
       <div class="cta-band">
         <h2>Compruébalo en tu propia red</h2>
-        <p>WiFi Monitor hace este escaneo en Windows y te dice el fabricante, la IP y la MAC de cada aparato conectado. Es gratis y sin registro; Intrusos, Historial y Alertas se desbloquean una sola vez por USD 1,99.</p>
-        <a class="btn" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener">Descargar gratis en Microsoft Store</a>
+        <p>WiFi Monitor hace este escaneo en Windows y te muestra el fabricante, la IP y la MAC de cada aparato conectado. Es gratis y sin registro; Intrusos, Historial y Alertas se desbloquean una sola vez por USD 1,99.</p>
+        <a class="btn" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener">Instalar gratis desde la Store</a>
         <p class="note">Windows 10 y 11 · La app no bloquea dispositivos ni entra a tu módem: identifica cada equipo para que tú decidas.</p>
       </div>
 
@@ -213,8 +230,6 @@
           <li><a href="/quien-esta-conectado-a-mi-wifi/">¿Quién está conectado a mi WiFi? Cómo verlo desde tu PC</a></li>
 <li><a href="/como-saber-si-me-roban-el-wifi/">Cómo saber si te roban el WiFi: la comprobación que sí sirve</a></li>
           <li><a href="/">Todas las funciones de la app</a></li>
-        
-          <li><a href="/como-bloquear-dispositivos-en-el-router/">Cómo bloquear un dispositivo desde el router</a></li>
         </ul>
       </section>
     </article>
@@ -227,6 +242,14 @@
     <p>© 2026 WiFi Monitor · <a href="/privacidad/">Privacidad</a> · <a href="mailto:hola@wifimonitor.app">Contacto</a></p>
   </div>
 </footer>
+
+<script>
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('details.lang[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+  });
+</script>
 
 </body>
 </html>

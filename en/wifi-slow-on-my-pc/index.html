@@ -8,10 +8,14 @@
 <link rel="canonical" href="https://wifimonitor.app/en/wifi-slow-on-my-pc/">
 <link rel="alternate" hreflang="es" href="https://wifimonitor.app/wifi-lento-en-mi-pc/">
 <link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/wifi-slow-on-my-pc/">
+<link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/wifi-lento-no-meu-pc/">
+<link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/wifi-lent-sur-mon-pc/">
+<link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wlan-langsam-am-pc/">
+<link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/wifi-lento-sul-mio-pc/">
 <link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/wifi-lento-en-mi-pc/">
 <meta name="theme-color" content="#0a0f1a">
 <link rel="icon" href="/assets/icono.png" type="image/png">
-<link rel="stylesheet" href="/assets/guia.css">
+<link rel="stylesheet" href="/assets/guia.css?v=20261211b">
 
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
@@ -130,7 +134,17 @@
   <div class="wrap">
     <a class="brand" href="/en/"><img src="/assets/icono.png" alt="">WiFi Monitor</a>
     <div class="hdr-r">
-      <a class="idioma" href="/wifi-lento-en-mi-pc/" hreflang="es">ES</a>
+      <details class="lang">
+        <summary>EN<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul>
+        <li><a href="https://wifimonitor.app/wifi-lento-en-mi-pc/" hreflang="es">Español</a></li>
+        <li><a href="https://wifimonitor.app/en/wifi-slow-on-my-pc/" hreflang="en" aria-current="page">English</a></li>
+        <li><a href="https://wifimonitor.app/pt/wifi-lento-no-meu-pc/" hreflang="pt">Português</a></li>
+        <li><a href="https://wifimonitor.app/fr/wifi-lent-sur-mon-pc/" hreflang="fr">Français</a></li>
+        <li><a href="https://wifimonitor.app/de/wlan-langsam-am-pc/" hreflang="de">Deutsch</a></li>
+        <li><a href="https://wifimonitor.app/it/wifi-lento-sul-mio-pc/" hreflang="it">Italiano</a></li>
+        </ul>
+      </details>
       <a class="btn sm" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener"><span class="long">Get it free from the Store</span><span class="short">Store</span></a>
     </div>
   </div>
@@ -139,13 +153,17 @@
 <main>
   <div class="wrap">
     <article>
-      <nav class="crumbs" aria-label="Ruta"><a href="/en/">WiFi Monitor</a><span>›</span>Guides<span>›</span>WiFi slow on my PC: is it the network or the machine?</nav>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/en/">WiFi Monitor</a><span>›</span>Guides<span>›</span>WiFi slow on my PC: is it the network or the machine?</nav>
       <h1>WiFi slow on my PC: is it the network or the machine?</h1>
       <p class="lead">If your phone loads pages fine next to the PC while the PC stutters, your internet isn't the problem. If both are bad, it is. Telling those two apart saves pointless support calls and worse purchases.</p>
-      <p class="meta">Updated: December 2026 · 7 min</p>
+      <p class="meta">Updated: December 2026 · 7 min read</p>
       <div class="answer"><p><b>Short answer:</b> measure on the PC and on your phone in the same spot at the same time. Phone fine, PC not: the bottleneck is the machine — adapter, band, driver or background load. Both bad: the network — channel, router, coverage or the plan you pay for.</p>
 <p>Windows' signal bars don't measure speed, they measure signal strength. Almost full bars on a congested channel can deliver 3 Mbps.</p></div>
-      
+      <figure>
+  <img src="/assets/captura-velocidad.jpg" alt="Speed test showing download, upload and latency" loading="lazy">
+  <figcaption>The test measures download, upload and latency: latency explains the stutter better than Mbps does.</figcaption>
+</figure>
+
 <h2>The two-minute test that separates the two cases</h2>
 <div class="steps">
   <div class="step"><b class="n">1</b><div><h3>Measure on the PC, over WiFi</h3><p>Download, upload and latency, with no other downloads running. Write down all three numbers, not just download.</p></div></div>
@@ -195,12 +213,11 @@
   <p><b>What the app measures, and what it doesn't:</b> it measures your connection's speed from the PC, the latency, and how your WiFi network behaves, and it keeps a history of your connection's traffic (not per-device traffic). It doesn't map coverage room by room or test your house's cabling. It's a Windows desktop app: it won't fix the problem for you, it tells you where it is so you fix it in the right place.</p>
 </div>
 
-      
 
       <div class="cta-band">
         <h2>Check it on your own network</h2>
         <p>WiFi Monitor runs this scan on Windows and shows the manufacturer, IP and MAC of every connected device. It is free and needs no account; Intruders, History and Alerts unlock once for USD 1.99.</p>
-        <a class="btn" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener">Download free from Microsoft Store</a>
+        <a class="btn" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener">Get it free from the Store</a>
         <p class="note">Windows 10 and 11 · The app does not block devices or touch your router: it identifies each device so you can decide.</p>
       </div>
 
@@ -210,8 +227,6 @@
           <li><a href="/en/who-is-connected-to-my-wifi-from-pc/">Who is connected to my WiFi? See it from your PC</a></li>
 <li><a href="/en/how-to-tell-if-someone-is-stealing-my-wifi/">How to tell if someone is stealing your WiFi</a></li>
           <li><a href="/en/">Everything the app does</a></li>
-        
-          <li><a href="/en/how-to-block-a-device-on-your-wifi/">How to block a device on your WiFi</a></li>
         </ul>
       </section>
     </article>
@@ -221,9 +236,17 @@
 <footer>
   <div class="wrap">
     <p>WiFi Monitor is an independent product. Microsoft, Windows and Microsoft Store are trademarks of Microsoft Corporation.</p>
-    <p>© 2026 WiFi Monitor · <a href="/privacidad/#en">Privacy</a> · <a href="mailto:hola@wifimonitor.app">Contact</a></p>
+    <p>© 2026 WiFi Monitor · <a href="/privacidad/">Privacy</a> · <a href="mailto:hola@wifimonitor.app">Contact</a></p>
   </div>
 </footer>
+
+<script>
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('details.lang[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+  });
+</script>
 
 </body>
 </html>

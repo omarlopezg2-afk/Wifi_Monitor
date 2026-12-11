@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quem está conectado ao meu WiFi? Como ver pelo PC</title>
+<meta name="description" content="Como ver a lista real de dispositivos conectados ao seu WiFi pelo Windows, com fabricante, IP e MAC, sem entrar na configuração do modem. O que significa cada nome estranho e o que fazer se sobrar um aparelho.">
+<link rel="canonical" href="https://wifimonitor.app/pt/quem-esta-conectado-ao-meu-wifi/">
+<link rel="alternate" hreflang="es" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/">
+<link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/who-is-connected-to-my-wifi-from-pc/">
+<link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/quem-esta-conectado-ao-meu-wifi/">
+<link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/qui-est-connecte-a-mon-wifi/">
+<link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wer-ist-mit-meinem-wlan-verbunden/">
+<link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/chi-e-connesso-al-mio-wifi/">
+<link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/">
+<meta name="theme-color" content="#0a0f1a">
+<link rel="icon" href="/assets/icono.png" type="image/png">
+<link rel="stylesheet" href="/assets/guia.css?v=20261211b">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Quem está conectado ao meu WiFi? Como ver pelo PC">
+<meta property="og:description" content="Como ver a lista real de dispositivos conectados ao seu WiFi pelo Windows, com fabricante, IP e MAC, sem entrar na configuração do modem. O que significa cada nome estranho e o que fazer se sobrar um aparelho.">
+<meta property="og:image" content="https://wifimonitor.app/assets/captura-dispositivos.jpg">
+<meta property="og:url" content="https://wifimonitor.app/pt/quem-esta-conectado-ao-meu-wifi/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Quem está conectado ao meu WiFi? Como ver pelo PC">
+<meta name="twitter:description" content="Como ver a lista real de dispositivos conectados ao seu WiFi pelo Windows, com fabricante, IP e MAC, sem entrar na configuração do modem. O que significa cada nome estranho e o que fazer se sobrar um aparelho.">
+<meta name="twitter:image" content="https://wifimonitor.app/assets/captura-dispositivos.jpg">
+
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Quem está conectado ao meu WiFi? Como ver pelo PC",
+  "description": "Como ver a lista real de dispositivos conectados ao seu WiFi pelo Windows, com fabricante, IP e MAC, sem entrar na configuração do modem. O que significa cada nome estranho e o que fazer se sobrar um aparelho.",
+  "inLanguage": "pt",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "author": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "mainEntityOfPage": {
+   "@type": "WebPage",
+   "@id": "https://wifimonitor.app/pt/quem-esta-conectado-ao-meu-wifi/"
+  },
+  "image": "https://wifimonitor.app/assets/captura-dispositivos.jpg",
+  "about": {
+   "@type": "SoftwareApplication",
+   "name": "WiFi Monitor",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Windows 10, Windows 11"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "WiFi Monitor",
+    "item": "https://wifimonitor.app/pt/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Quem está conectado ao meu WiFi? Como ver pelo PC",
+    "item": "https://wifimonitor.app/pt/quem-esta-conectado-ao-meu-wifi/"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "pt",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Posso ver quem está conectado ao meu WiFi pelo celular?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Sim, com apps de Android ou iOS, mas com uma limitação importante: o iOS não permite o mesmo tipo de varredura de rede local, então os apps de iPhone costumam mostrar menos do que existe. Pelo PC com Windows você vê a lista completa, que é o que você precisa para fechar o inventário da sua casa."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Por que aparecem aparelhos que não reconheço se minha senha é forte?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Por três motivos comuns: alguém da casa conectou um aparelho novo, um equipamento seu usa MAC privada e aparece com outra identidade, ou há um repetidor ou PLC com interface própria. Antes de pensar em intruso, desligue os seus um a um e atualize a lista."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "O app precisa da senha do modem?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Não. Ele não entra na página do roteador nem pede credenciais: trabalha com o que a rede local expõe por conta própria. Por isso também não consegue bloquear nem desconectar aparelhos; isso se faz no modem."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Com que frequência posso revisar a lista?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Quantas vezes quiser. A varredura é leve e não altera a rede. Se você quiser ser avisado quando aparecer um equipamento fora da sua lista, isso faz parte da versão completa (Intrusos e Alertas, USD 1,99 uma única vez), e funciona com o app aberto."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Um intruso consegue se esconder da lista?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Um equipamento conectado à sua rede aparece na tabela do roteador; se esconder por completo não é trivial. O que acontece é ele aparecer com MAC aleatória e fabricante genérico, que é o que confunde as pessoas, não que seja invisível."
+    }
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="/pt/"><img src="/assets/icono.png" alt="">WiFi Monitor</a>
+    <div class="hdr-r">
+      <details class="lang">
+        <summary>PO<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul>
+        <li><a href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/" hreflang="es">Español</a></li>
+        <li><a href="https://wifimonitor.app/en/who-is-connected-to-my-wifi-from-pc/" hreflang="en">English</a></li>
+        <li><a href="https://wifimonitor.app/pt/quem-esta-conectado-ao-meu-wifi/" hreflang="pt" aria-current="page">Português</a></li>
+        <li><a href="https://wifimonitor.app/fr/qui-est-connecte-a-mon-wifi/" hreflang="fr">Français</a></li>
+        <li><a href="https://wifimonitor.app/de/wer-ist-mit-meinem-wlan-verbunden/" hreflang="de">Deutsch</a></li>
+        <li><a href="https://wifimonitor.app/it/chi-e-connesso-al-mio-wifi/" hreflang="it">Italiano</a></li>
+        </ul>
+      </details>
+      <a class="btn sm" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener"><span class="long">Instalar grátis da Store</span><span class="short">Store</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <article>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/pt/">WiFi Monitor</a><span>›</span>Guias<span>›</span>Quem está conectado ao meu WiFi? Como ver pelo PC</nav>
+      <h1>Quem está conectado ao meu WiFi? Como ver pelo PC</h1>
+      <p class="lead">A lista do modem diz que há sete aparelhos, mas chama eles de <code>android-a8f2c91</code> e <code>unknown-device</code>. Pelo Windows você vê a mesma lista com uma diferença que resolve: o fabricante de cada equipamento, o IP e o MAC.</p>
+      <p class="meta">Atualizado: dezembro de 2026 · 7 min de leitura</p>
+      <div class="answer"><p><b>Resumo:</b> pelo PC com Windows, uma varredura da rede local devolve a lista de aparelhos conectados com IP, MAC e o fabricante do adaptador de rede (Samsung, Apple, TP-Link, Espressif…). É isso que transforma um nome inútil em um dispositivo identificável.</p>
+<p>A página do modem mostra a mesma informação, mas quase sempre sem fabricante e com nomes que o próprio roteador atribui. E tem um detalhe que quase ninguém fala: os celulares modernos usam <b>MAC aleatória</b>, então o fabricante pode não corresponder ao telefone.</p></div>
+      
+<figure>
+  <img src="/assets/captura-dispositivos.jpg" alt="Lista de dispositivos conectados com fabricante, IP e MAC no WiFi Monitor" loading="lazy">
+  <figcaption>Cada equipamento com fabricante, IP e MAC. A coluna que muda tudo é a do fabricante.</figcaption>
+</figure>
+
+<h2>Por que a lista do modem não diz quem é quem</h2>
+<p>Os modems de operadora mostram os aparelhos conectados, sim. O problema é como mostram: o nome que aparece é o <strong>hostname</strong> que o próprio aparelho informou por DHCP, e muitos dispositivos não se identificam ou se identificam com um código.</p>
+<p>Resultado: você vê uma linha <code>android-a8f2c91</code>, outra <code>DESKTOP-4KP91</code> e outra <code>unknown-device</code>. Sabe que há três aparelhos, mas não quais. Num modem de fibra típico essa lista pode ter quinze linhas e nenhuma diz «esta é a TV do quarto».</p>
+<p>São três dados que de fato identificam um aparelho:</p>
+<ul>
+  <li><strong>Fabricante</strong>, deduzido dos três primeiros bytes do MAC (o OUI). É a pista mais útil: separa uma TV Samsung de uma impressora HP.</li>
+  <li><strong>Endereço MAC</strong> completo, que é a identidade do adaptador de rede. Se um aparelho se repete com dois MACs diferentes, são duas interfaces (por exemplo, o mesmo notebook por WiFi e por cabo).</li>
+  <li><strong>IP</strong>, que muda quando o roteador distribui de novo, então serve para ordenar, não para reconhecer.</li>
+</ul>
+
+<h2>Como ver pelo Windows, passo a passo</h2>
+<div class="steps">
+  <div class="step"><b class="n">1</b><div><h3>Abra o app no PC conectado a essa rede</h3><p>O WiFi Monitor faz a varredura da rede local do computador onde roda. Não precisa da senha do modem nem entrar na página de administração.</p></div></div>
+  <div class="step"><b class="n">2</b><div><h3>Leia a lista pelo fabricante</h3><p>Você vê cada equipamento com fabricante, IP e MAC, mais um resumo por tipo (TV, celular, impressora, computador). Os que você não reconhecer são os que precisam ser localizados.</p></div></div>
+  <div class="step"><b class="n">3</b><div><h3>Confira de graça se quiser uma segunda opinião</h3><p>Sem instalar nada, <code>arp -a</code> no Prompt de Comando mostra a tabela de vizinhos do PC. É uma lista parcial: só aparecem os equipamentos com os quais seu PC trocou tráfego recentemente, e sem fabricante.</p></div></div>
+</div>
+<p>É por isso, na prática, que o app faz uma varredura ativa em vez de ler a tabela ARP: a tabela do sistema fica curta e confunde mais do que ajuda quando há aparelhos silenciosos, como uma câmera ou uma tomada inteligente.</p>
+
+<h2>Como identificar o aparelho que você não reconhece</h2>
+<p>Com o fabricante na frente, o trabalho muda de adivinhar para descartar. O método que funciona, na ordem:</p>
+<ol>
+  <li><strong>Conte o que deveria ter.</strong> Numa casa com dois celulares, uma TV, um tablet, um notebook e uma impressora são seis equipamentos, não oito. A diferença é o que você procura.</li>
+  <li><strong>Desligue um a um.</strong> Desconecte a TV do wifi e atualize a lista. Se uma linha sumir, você já sabe qual era. É lento, mas não falha.</li>
+  <li><strong>Olhe o fabricante antes do nome.</strong> Um «Espressif» costuma ser automação barata; um «Tuya» é lâmpada ou tomada inteligente; um «Apple» numa casa sem produtos Apple é motivo para revisar.</li>
+  <li><strong>Desconfie do nome que parece gente.</strong> Se um equipamento se chama «João-PC» e ninguém na casa se chama João, alguém digitou esse nome ao configurar o aparelho.</li>
+</ol>
+
+<h3>O detalhe da MAC aleatória que quase ninguém conta</h3>
+<p>Desde o iOS 14 e o Android 10, os celulares usam um endereço MAC privado que muda por rede. Duas consequências práticas:</p>
+<ul>
+  <li>O fabricante deduzido desse MAC pode sair genérico ou simplesmente errado.</li>
+  <li>O mesmo telefone pode aparecer como dois equipamentos diferentes, ou «sumir» da lista e voltar com outra identidade.</li>
+</ul>
+<p>Se a conta não fecha por um ou dois aparelhos, antes de se alarmar confira nos Ajustes do celular se ele está usando «endereço MAC privado» para essa rede. Muitos falsos intrusos são o celular da casa com identidade rotativa.</p>
+
+<h2>Quantos dispositivos é normal ter conectados?</h2>
+<p>Mais do que se imagina. Uma casa com dois adultos costuma ter entre 8 e 15 equipamentos, porque cada TV, console, caixa de som, lâmpada e tomada inteligente conta como um. Uma casa com automação passa de vinte com facilidade.</p>
+<table>
+  <tr><th>Tipo de casa</th><th>Equipamentos esperados</th><th>Observação</th></tr>
+  <tr><td>Casal, sem automação</td><td><b>6 – 10</b></td><td>Dois celulares, notebooks, TV, talvez um console</td></tr>
+  <tr><td>Família com filhos</td><td><b>10 – 18</b></td><td>Tablets, consoles, relógios, câmeras</td></tr>
+  <tr><td>Casa com automação</td><td><b>15 – 30</b></td><td>Lâmpadas, tomadas, robô aspirador, câmeras</td></tr>
+</table>
+<p>Então «vejo muitos aparelhos» não é sinal de roubo. O sinal é ver um que você não consegue localizar depois de desligar tudo o que é seu.</p>
+
+<h2>Se sobrar um aparelho: o que fazer e em que ordem</h2>
+<ol>
+  <li><strong>Confirme que não é seu</strong> com o método de desligar e atualizar. Um repetidor de sinal ou um PLC com wifi também aparecem como equipamentos e são fáceis de esquecer.</li>
+  <li><strong>Troque a senha do wifi</strong> no modem, com WPA2 ou WPA3. É a única coisa que corta o acesso de verdade. Faça isso pela página do roteador, por cabo se puder, para não ficar de fora no meio do caminho.</li>
+  <li><strong>Desative o WPS</strong> se estiver ligado. É o botão de parear e também a porta de entrada mais fácil sem a senha.</li>
+  <li><strong>Revise a rede de convidados</strong> e o wifi da TV ou do decodificador: às vezes há uma segunda rede com senha antiga que ninguém lembra.</li>
+  <li><strong>Anote o MAC do equipamento que sobra</strong> antes de mudar qualquer coisa. Se ele voltar a aparecer depois da troca de senha, você já sabe qual é e pode bloqueá-lo por MAC no modem.</li>
+</ol>
+<p>Bloquear por MAC não é infalível — dá para falsificar — mas aumenta bastante o custo para um vizinho com a senha. O que nenhum app de desktop vai fazer é bloquear o aparelho por você: o bloqueio vive no roteador.</p>
+
+<div class="honest">
+  <p><b>O que o WiFi Monitor não faz</b>, para você não ter surpresa: não bloqueia dispositivos nem mexe em nada do seu modem, só lê a rede para mostrar. Não diz o nome da pessoa dona do aparelho, porque isso não existe na rede: os equipamentos se identificam por fabricante e MAC. Não divide o consumo por dispositivo. E os avisos de aparelho novo chegam enquanto o app está aberto, não com a janela fechada.</p>
+  <p>É um app de <b>PC com Windows 10 e 11</b>, não de celular, e o PC precisa estar ligado e conectado à rede que você quer verificar.</p>
+</div>
+
+
+      <div class="cta-band">
+        <h2>Confira na sua própria rede</h2>
+        <p>O WiFi Monitor faz essa varredura no Windows e mostra o fabricante, o IP e o MAC de cada aparelho conectado. É grátis e sem cadastro; Intrusos, Histórico e Alertas são liberados uma única vez por USD 1,99.</p>
+        <a class="btn" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener">Instalar grátis da Store</a>
+        <p class="note">Windows 10 e 11 · O app não bloqueia dispositivos nem entra no seu modem: identifica cada aparelho para você decidir.</p>
+      </div>
+
+      <section class="rel">
+        <h2>Continue lendo</h2>
+        <ul>
+          <li><a href="/pt/como-saber-se-estao-roubando-meu-wifi/">Como saber se estão roubando seu WiFi: a checagem que funciona</a></li>
+<li><a href="/pt/wifi-lento-no-meu-pc/">WiFi lento no meu PC: é a rede ou o computador?</a></li>
+          <li><a href="/pt/">Tudo o que o app faz</a></li>
+        </ul>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>WiFi Monitor é um produto independente. Microsoft, Windows e Microsoft Store são marcas registradas da Microsoft Corporation.</p>
+    <p>© 2026 WiFi Monitor · <a href="/privacidad/">Privacidade</a> · <a href="mailto:hola@wifimonitor.app">Contato</a></p>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('details.lang[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+  });
+</script>
+
+</body>
+</html>

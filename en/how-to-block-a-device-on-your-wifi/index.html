@@ -8,10 +8,14 @@
 <link rel="canonical" href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/">
 <link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/">
 <link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/">
+<link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/como-bloquear-dispositivos-no-roteador/">
+<link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/comment-bloquer-un-appareil-sur-le-wifi/">
+<link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/geraet-im-wlan-blockieren/">
+<link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/">
 <link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/">
 <meta name="theme-color" content="#0a0f1a">
 <link rel="icon" href="/assets/icono.png" type="image/png">
-<link rel="stylesheet" href="/assets/guia.css">
+<link rel="stylesheet" href="/assets/guia.css?v=20261211b">
 
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
@@ -130,7 +134,17 @@
   <div class="wrap">
     <a class="brand" href="/en/"><img src="/assets/icono.png" alt="">WiFi Monitor</a>
     <div class="hdr-r">
-      <a class="idioma" href="/como-bloquear-dispositivos-en-el-router/" hreflang="es">ES</a>
+      <details class="lang">
+        <summary>EN<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul>
+        <li><a href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/" hreflang="es">Español</a></li>
+        <li><a href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/" hreflang="en" aria-current="page">English</a></li>
+        <li><a href="https://wifimonitor.app/pt/como-bloquear-dispositivos-no-roteador/" hreflang="pt">Português</a></li>
+        <li><a href="https://wifimonitor.app/fr/comment-bloquer-un-appareil-sur-le-wifi/" hreflang="fr">Français</a></li>
+        <li><a href="https://wifimonitor.app/de/geraet-im-wlan-blockieren/" hreflang="de">Deutsch</a></li>
+        <li><a href="https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/" hreflang="it">Italiano</a></li>
+        </ul>
+      </details>
       <a class="btn sm" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener"><span class="long">Get it free from the Store</span><span class="short">Store</span></a>
     </div>
   </div>
@@ -139,10 +153,10 @@
 <main>
   <div class="wrap">
     <article>
-      <nav class="crumbs" aria-label="Ruta"><a href="/en/">WiFi Monitor</a><span>›</span>Guides<span>›</span>How to block a device on your WiFi</nav>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/en/">WiFi Monitor</a><span>›</span>Guides<span>›</span>How to block a device on your WiFi</nav>
       <h1>How to block a device on your WiFi</h1>
       <p class="lead">Blocking lives in the router — not in an app, not on your phone. Here are the three methods that exist, which one fits each case, and why two of them give you a false sense of security.</p>
-      <p class="meta">Updated: December 2026 · 7 min</p>
+      <p class="meta">Updated: December 2026 · 7 min read</p>
       <div class="answer"><p><b>Short answer:</b> there are three ways to block a device: a <b>MAC blacklist</b> (block one specific address), a <b>MAC whitelist</b> (only approved addresses get in) and <b>parental or schedule controls</b> (cut access at set hours). All three are configured on the router's admin page.</p>
 <p>The most used one, the blacklist, is also the weakest: MAC addresses can be spoofed, and modern phones change theirs on their own. The only thing that really cuts access is <b>changing the password and using WPA3</b>. Blocking is household administration, not a lock.</p></div>
       
@@ -199,12 +213,11 @@
   <p><b>What WiFi Monitor does and doesn't do:</b> it identifies every connected device with manufacturer, IP and MAC, and the full version (USD 1.99 once) keeps a whitelist of your devices so anything outside it gets flagged. It <b>does not block anything</b>: it doesn't log into the router or change its settings. Blocking happens where it always did — on the router, using the MAC the app gives you. It's a Windows 10 and 11 app, not a phone app.</p>
 </div>
 
-      
 
       <div class="cta-band">
         <h2>Check it on your own network</h2>
         <p>WiFi Monitor runs this scan on Windows and shows the manufacturer, IP and MAC of every connected device. It is free and needs no account; Intruders, History and Alerts unlock once for USD 1.99.</p>
-        <a class="btn" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener">Download free from Microsoft Store</a>
+        <a class="btn" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener">Get it free from the Store</a>
         <p class="note">Windows 10 and 11 · The app does not block devices or touch your router: it identifies each device so you can decide.</p>
       </div>
 
@@ -223,9 +236,17 @@
 <footer>
   <div class="wrap">
     <p>WiFi Monitor is an independent product. Microsoft, Windows and Microsoft Store are trademarks of Microsoft Corporation.</p>
-    <p>© 2026 WiFi Monitor · <a href="/privacidad/#en">Privacy</a> · <a href="mailto:hola@wifimonitor.app">Contact</a></p>
+    <p>© 2026 WiFi Monitor · <a href="/privacidad/">Privacy</a> · <a href="mailto:hola@wifimonitor.app">Contact</a></p>
   </div>
 </footer>
+
+<script>
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('details.lang[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+  });
+</script>
 
 </body>
 </html>

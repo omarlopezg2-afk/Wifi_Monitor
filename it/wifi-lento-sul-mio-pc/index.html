@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WiFi lento sul mio PC: è la rete o il computer?</title>
+<meta name="description" content="Come capire in dieci minuti se il wifi lento è nel PC o nella rete: cosa misurare con un test di velocità, come confrontare con lo smartphone, le sei cause tipiche su Windows e quali numeri contano davvero.">
+<link rel="canonical" href="https://wifimonitor.app/it/wifi-lento-sul-mio-pc/">
+<link rel="alternate" hreflang="es" href="https://wifimonitor.app/wifi-lento-en-mi-pc/">
+<link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/wifi-slow-on-my-pc/">
+<link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/wifi-lento-no-meu-pc/">
+<link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/wifi-lent-sur-mon-pc/">
+<link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wlan-langsam-am-pc/">
+<link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/wifi-lento-sul-mio-pc/">
+<link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/wifi-lento-en-mi-pc/">
+<meta name="theme-color" content="#0a0f1a">
+<link rel="icon" href="/assets/icono.png" type="image/png">
+<link rel="stylesheet" href="/assets/guia.css?v=20261211b">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="WiFi lento sul mio PC: è la rete o il computer?">
+<meta property="og:description" content="Come capire in dieci minuti se il wifi lento è nel PC o nella rete: cosa misurare con un test di velocità, come confrontare con lo smartphone, le sei cause tipiche su Windows e quali numeri contano davvero.">
+<meta property="og:image" content="https://wifimonitor.app/assets/captura-velocidad.jpg">
+<meta property="og:url" content="https://wifimonitor.app/it/wifi-lento-sul-mio-pc/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WiFi lento sul mio PC: è la rete o il computer?">
+<meta name="twitter:description" content="Come capire in dieci minuti se il wifi lento è nel PC o nella rete: cosa misurare con un test di velocità, come confrontare con lo smartphone, le sei cause tipiche su Windows e quali numeri contano davvero.">
+<meta name="twitter:image" content="https://wifimonitor.app/assets/captura-velocidad.jpg">
+
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "WiFi lento sul mio PC: come capire se il problema è la rete o il computer",
+  "description": "Come capire in dieci minuti se il wifi lento è nel PC o nella rete: cosa misurare con un test di velocità, come confrontare con lo smartphone, le sei cause tipiche su Windows e quali numeri contano davvero.",
+  "inLanguage": "it",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "author": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "mainEntityOfPage": {
+   "@type": "WebPage",
+   "@id": "https://wifimonitor.app/it/wifi-lento-sul-mio-pc/"
+  },
+  "image": "https://wifimonitor.app/assets/captura-velocidad.jpg",
+  "about": {
+   "@type": "SoftwareApplication",
+   "name": "WiFi Monitor",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Windows 10, Windows 11"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "WiFi Monitor",
+    "item": "https://wifimonitor.app/it/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "WiFi lento sul mio PC: come capire se il problema è la rete o il computer",
+    "item": "https://wifimonitor.app/it/wifi-lento-sul-mio-pc/"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "it",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Perché internet va lento solo sul computer e bene sullo smartphone?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Quasi sempre per l'adattatore: il PC è collegato alla rete a 2,4 GHz, il driver è vecchio o il risparmio energetico sta spegnendo la scheda a tratti. Confrontare la velocità nello stesso punto con i due dispositivi lo conferma in due minuti."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Quanti Mbps servono per guardare video senza interruzioni?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Netflix pubblica 3 Mbps per HD 720p, 5 Mbps per Full HD e 15 Mbps per il 4K, per schermo. Conviene avere margine su quelle cifre perché il wifi perde velocità con la distanza e con i dispositivi che condividono la rete."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Le tacche di segnale di Windows servono a misurare la velocità?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. Misurano la potenza del segnale, non il flusso. Puoi avere la barra quasi piena e una velocità molto bassa se il canale è saturo o l'adattatore è mal configurato. Quello che va guardato è una misura reale di download, upload e latenza."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Cambiare canale al router aiuta davvero?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Sulla 2,4 GHz sì, e parecchio: è una banda condivisa con i router dei vicini e ci sono solo tre canali che non si sovrappongono (1, 6 e 11). Sulla 5 GHz c'è molto più spazio, quindi la soluzione abituale è spostarsi su quella banda."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Come faccio a capire se è colpa del provider?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Con una misura via cavo. Se via cavo la velocità è molto al di sotto del piano in orari diversi, o la latenza sale ogni sera con qualsiasi dispositivo, il problema non è nel PC né nel wifi. Porta tre misure con ora e data per il reclamo."
+    }
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="/it/"><img src="/assets/icono.png" alt="">WiFi Monitor</a>
+    <div class="hdr-r">
+      <details class="lang">
+        <summary>IT<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul>
+        <li><a href="https://wifimonitor.app/wifi-lento-en-mi-pc/" hreflang="es">Español</a></li>
+        <li><a href="https://wifimonitor.app/en/wifi-slow-on-my-pc/" hreflang="en">English</a></li>
+        <li><a href="https://wifimonitor.app/pt/wifi-lento-no-meu-pc/" hreflang="pt">Português</a></li>
+        <li><a href="https://wifimonitor.app/fr/wifi-lent-sur-mon-pc/" hreflang="fr">Français</a></li>
+        <li><a href="https://wifimonitor.app/de/wlan-langsam-am-pc/" hreflang="de">Deutsch</a></li>
+        <li><a href="https://wifimonitor.app/it/wifi-lento-sul-mio-pc/" hreflang="it" aria-current="page">Italiano</a></li>
+        </ul>
+      </details>
+      <a class="btn sm" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener"><span class="long">Installa gratis dallo Store</span><span class="short">Store</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <article>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/it/">WiFi Monitor</a><span>›</span>Guide<span>›</span>WiFi lento sul mio PC: come capire se il problema è la rete o il computer</nav>
+      <h1>WiFi lento sul mio PC: come capire se il problema è la rete o il computer</h1>
+      <p class="lead">Se lo smartphone naviga bene accanto al PC e il PC va a scatti, il problema non è la connessione. Se vanno male entrambi, il problema è la rete o il provider. Distinguerli bene evita chiamate inutili e acquisti peggiori.</p>
+      <p class="meta">Aggiornato: dicembre 2026 · 7 min di lettura</p>
+      <div class="answer"><p><b>In breve:</b> misura con il PC e con lo smartphone nello stesso punto e nello stesso momento. Se lo smartphone va bene e il PC no, il collo di bottiglia è nel computer (adattatore, banda, driver o processi in esecuzione). Se vanno male entrambi, è la rete: canale, modem, copertura o il piano che paghi.</p>
+<p>Le tacche di segnale di Windows non misurano la velocità: misurano la potenza del segnale. Una barra quasi piena su un canale saturo può dare 3 Mbps reali.</p></div>
+      <figure>
+  <img src="/assets/captura-velocidad.jpg" alt="Test di velocità con download, upload e latenza" loading="lazy">
+  <figcaption>Il test misura download, upload e latenza: la latenza spiega gli scatti meglio dei Mbps.</figcaption>
+</figure>
+
+<h2>Il test di due minuti che separa i due casi</h2>
+<div class="steps">
+  <div class="step"><b class="n">1</b><div><h3>Misura sul PC, via wifi</h3><p>Esegui un test di velocità: download, upload e latenza, senza altri download aperti. Annota i tre numeri, non solo il download.</p></div></div>
+  <div class="step"><b class="n">2</b><div><h3>Misura sullo smartphone, vicino al router</h3><p>Stesso test, stessa rete. Se lo smartphone fa 80 Mbps e il PC 8 Mbps, la diagnosi è fatta: è il PC.</p></div></div>
+  <div class="step"><b class="n">3</b><div><h3>Ripeti la misura del PC vicino al router</h3><p>Se avvicinandoti la velocità sale molto, il problema è la copertura e non l'adattatore. Se non cambia nulla, è il computer o il canale.</p></div></div>
+  <div class="step"><b class="n">4</b><div><h3>Se puoi, misura via cavo</h3><p>Il cavo è il riferimento del piano che paghi. Se via cavo arrivano 100 Mbps e via wifi 15 nello stesso punto, il problema è il wifi, non il provider.</p></div></div>
+</div>
+
+<h2>Le sei cause tipiche su Windows, in ordine di frequenza</h2>
+<table>
+  <tr><th>Causa</th><th>Come si riconosce</th><th>Come si risolve</th></tr>
+  <tr><td><b>1. Sei sulla 2,4 GHz</b></td><td>La rete 5 GHz non compare o ha lo stesso nome</td><td>Collegarsi alla rete 5 GHz, che ha meno portata ma è molto più veloce</td></tr>
+  <tr><td><b>2. Risparmio energetico dell'adattatore</b></td><td>Va lento o si interrompe con il computer inattivo</td><td>Gestione dispositivi → adattatore wifi → Risparmio energia → disattivare il risparmio</td></tr>
+  <tr><td><b>3. Driver vecchio o generico</b></td><td>Velocità molto al di sotto di ciò che supporta l'adattatore</td><td>Installare il driver del produttore del chip (Intel, Realtek, MediaTek), non quello di Windows Update</td></tr>
+  <tr><td><b>4. Canale saturo</b></td><td>Va male in certe ore e bene a notte fonda</td><td>Cambiare canale nel modem; sulla 2,4 GHz solo tre canali non si sovrappongono (1, 6 e 11)</td></tr>
+  <tr><td><b>5. Processi in esecuzione: OneDrive, Steam, Windows Update</b></td><td>Il PC va lento e il resto della casa bene</td><td>Controllare il Task Manager, colonna Rete; sospendere aggiornamenti e sincronizzazione</td></tr>
+  <tr><td><b>6. VPN, proxy o DNS</b></td><td>La velocità va bene ma la navigazione sembra pesante</td><td>Provare senza VPN; cambiare DNS con uno veloce e confrontare</td></tr>
+</table>
+<p>Se il computer è vecchio, c'è una settima causa che non si risolve con la configurazione: un adattatore wifi che supporta solo 2,4 GHz e lo standard 802.11n ha un tetto reale molto basso. Un adattatore USB a 5 GHz costa meno che cambiare il portatile.</p>
+
+<h2>Quali numeri contano, oltre ai Mbps</h2>
+<p>Il download è la cifra che tutti guardano ed è quella che meno spiega gli scatti. Per navigare e guardare video ne contano altri tre:</p>
+<ul>
+  <li><strong>Latenza (ping).</strong> Sotto i 40 ms va bene sul wifi domestico. Sopra i 100 ms si nota nelle videochiamate e nei giochi.</li>
+  <li><strong>Jitter.</strong> La variazione della latenza. Un ping di 30 ms con jitter di 80 ms si sente peggio di un ping stabile di 70 ms.</li>
+  <li><strong>Perdita di pacchetti.</strong> Qualsiasi perdita costante sopra l'1% è un problema serio: è quella che taglia l'audio nella chiamata.</li>
+</ul>
+<p>Come riferimento per il video, Netflix pubblica i suoi minimi per qualità: <strong>3 Mbps</strong> per HD 720p, <strong>5 Mbps</strong> per Full HD 1080p e <strong>15 Mbps</strong> per il 4K. Sono valori per schermo e senza margine: con due TV in 4K sono già 30 Mbps solo per lo streaming.</p>
+<p>E un avvertimento che si ripete nell'assistenza: avere un piano da 200 Mbps non risolve una latenza pessima. Sono due cose diverse, ed è la seconda che rompe le videochiamate.</p>
+
+<h2>Perché «va lento» non è lo stesso di «va a poca velocità»</h2>
+<p>Un video che resta bloccato nel caricamento può dipendere da tre cose diverse, e si risolvono in modo diverso:</p>
+<ul>
+  <li><strong>Poca velocità</strong> per la qualità scelta: il test lo smaschera, e si risolve abbassando la qualità o alzando il piano.</li>
+  <li><strong>Latenza o perdita alta</strong>: la velocità avanza eppure si interrompe. Il problema è la rete wifi, il canale o il modem.</li>
+  <li><strong>Problema del servizio</strong>: la tua connessione va bene e quello che fallisce è il server dall'altra parte.</li>
+</ul>
+<p>Separare questi tre casi è esattamente ciò che fa la diagnostica video dell'app: confronta la velocità misurata con ciò che serve a ogni qualità e ti dice se il problema è nella tua rete o nel servizio.</p>
+
+<h2>Quando il problema è davvero del provider</h2>
+<p>Tre sintomi puntano all'operatore e non al tuo computer:</p>
+<ol>
+  <li>La velocità via cavo è anche molto al di sotto del piano pagato, a qualsiasi ora.</li>
+  <li>La latenza sale in modo costante di sera, tutti i giorni, con qualsiasi dispositivo.</li>
+  <li>Cade l'intera connessione — non solo il wifi — e il modem si riavvia da solo.</li>
+</ol>
+<p>Per fare un reclamo, porta numeri: tre misure via cavo in orari diversi, con data. «Va lento» non apre un ticket; «alle 21:00 ho 12 Mbps via cavo su un piano da 100» sì.</p>
+
+<div class="honest">
+  <p><b>Quello che l'app misura e quello che non misura:</b> misura la velocità della tua connessione dal PC, la latenza e il comportamento della tua rete wifi, e conserva il traffico della tua connessione (non quello di ogni singolo dispositivo). Non fa test di copertura stanza per stanza né diagnostica il cablaggio di casa. Ed è un'app desktop per Windows: non corregge il problema al posto tuo, ti dice dov'è perché tu lo corregga nel posto giusto.</p>
+</div>
+
+
+      <div class="cta-band">
+        <h2>Verificalo sulla tua rete</h2>
+        <p>WiFi Monitor esegue questa scansione su Windows e mostra produttore, IP e MAC di ogni dispositivo connesso. È gratis e senza registrazione; Intrusi, Cronologia e Avvisi si sbloccano una volta sola per 1,99 USD.</p>
+        <a class="btn" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener">Installa gratis dallo Store</a>
+        <p class="note">Windows 10 e 11 · L'app non blocca dispositivi e non entra nel modem: identifica ogni dispositivo perché decida tu.</p>
+      </div>
+
+      <section class="rel">
+        <h2>Continua a leggere</h2>
+        <ul>
+          <li><a href="/it/chi-e-connesso-al-mio-wifi/">Chi è connesso al mio WiFi? Come vederlo dal PC</a></li>
+<li><a href="/it/come-capire-se-mi-rubano-il-wifi/">Come capire se mi rubano il WiFi: la prova che funziona</a></li>
+          <li><a href="/it/">Tutto quello che fa l'app</a></li>
+        </ul>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>WiFi Monitor è un prodotto indipendente. Microsoft, Windows e Microsoft Store sono marchi di Microsoft Corporation.</p>
+    <p>© 2026 WiFi Monitor · <a href="/privacidad/">Privacy</a> · <a href="mailto:hola@wifimonitor.app">Contatti</a></p>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('details.lang[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+  });
+</script>
+
+</body>
+</html>

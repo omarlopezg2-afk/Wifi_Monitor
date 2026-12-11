@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Come bloccare un dispositivo dal router (nel tuo WiFi)</title>
+<meta name="description" content="Bloccare un dispositivo dal wifi non si fa da un'app: si fa nel router. Quali opzioni ci sono (filtro MAC, lista bianca, controllo genitori), come entrare, quale funziona davvero e perché il filtro MAC è più debole di quanto sembri.">
+<link rel="canonical" href="https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/">
+<link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/">
+<link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/">
+<link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/como-bloquear-dispositivos-no-roteador/">
+<link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/comment-bloquer-un-appareil-sur-le-wifi/">
+<link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/geraet-im-wlan-blockieren/">
+<link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/">
+<link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/">
+<meta name="theme-color" content="#0a0f1a">
+<link rel="icon" href="/assets/icono.png" type="image/png">
+<link rel="stylesheet" href="/assets/guia.css?v=20261211b">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Come bloccare un dispositivo dal router (nel tuo WiFi)">
+<meta property="og:description" content="Bloccare un dispositivo dal wifi non si fa da un'app: si fa nel router. Quali opzioni ci sono (filtro MAC, lista bianca, controllo genitori), come entrare, quale funziona davvero e perché il filtro MAC è più debole di quanto sembri.">
+<meta property="og:image" content="https://wifimonitor.app/assets/captura-dispositivos.jpg">
+<meta property="og:url" content="https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Come bloccare un dispositivo dal router (nel tuo WiFi)">
+<meta name="twitter:description" content="Bloccare un dispositivo dal wifi non si fa da un'app: si fa nel router. Quali opzioni ci sono (filtro MAC, lista bianca, controllo genitori), come entrare, quale funziona davvero e perché il filtro MAC è più debole di quanto sembri.">
+<meta name="twitter:image" content="https://wifimonitor.app/assets/captura-dispositivos.jpg">
+
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Come bloccare un dispositivo dal router",
+  "description": "Bloccare un dispositivo dal wifi non si fa da un'app: si fa nel router. Quali opzioni ci sono (filtro MAC, lista bianca, controllo genitori), come entrare, quale funziona davvero e perché il filtro MAC è più debole di quanto sembri.",
+  "inLanguage": "it",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "author": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "mainEntityOfPage": {
+   "@type": "WebPage",
+   "@id": "https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/"
+  },
+  "image": "https://wifimonitor.app/assets/captura-dispositivos.jpg",
+  "about": {
+   "@type": "SoftwareApplication",
+   "name": "WiFi Monitor",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Windows 10, Windows 11"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "WiFi Monitor",
+    "item": "https://wifimonitor.app/it/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Come bloccare un dispositivo dal router",
+    "item": "https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "it",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Posso bloccare un dispositivo dallo smartphone?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Dallo smartphone puoi entrare nella pagina del router con il browser e fare la stessa cosa che dal PC, se conosci l'indirizzo e le credenziali di amministrazione. Le app che promettono di «bloccare dal telefono» in realtà stanno entrando in quella stessa pagina al posto tuo."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Bloccare per MAC funziona con un intruso?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Poco e per poco tempo. L'indirizzo MAC si può falsificare in due minuti, e gli smartphone moderni lo cambiano da soli per privacy. Serve a gestire i tuoi dispositivi, non come difesa: per un intruso, cambiare la password e usare WPA3 è la cosa efficace."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Perché non trovo l'opzione di filtro MAC nel mio modem?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Perché molti modem degli operatori consegnano un'interfaccia ridotta e non includono quella funzione. Le vie d'uscita sono chiedere le credenziali di amministratore al provider o mettere il tuo router in modalità bridge e gestire da lì."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "La lista bianca è più sicura della lista nera?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Sì, perché entrano solo i dispositivi autorizzati, ma è scomoda: ogni visita e ogni dispositivo nuovo richiede di entrare ad aggiungerlo. In una casa con quindici dispositivi e visite frequenti finisce per essere più lavoro che beneficio."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Qual è la differenza tra bloccare un dispositivo dal wifi e mettere il controllo genitori?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Bloccare impedisce a un dispositivo di entrare nella rete. Il controllo genitori lascia entrare il dispositivo ma taglia l'accesso a internet in certe ore o a certi siti. Per un intruso non serve il secondo: resta comunque connesso alla tua rete."
+    }
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="/it/"><img src="/assets/icono.png" alt="">WiFi Monitor</a>
+    <div class="hdr-r">
+      <details class="lang">
+        <summary>IT<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul>
+        <li><a href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/" hreflang="es">Español</a></li>
+        <li><a href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/" hreflang="en">English</a></li>
+        <li><a href="https://wifimonitor.app/pt/como-bloquear-dispositivos-no-roteador/" hreflang="pt">Português</a></li>
+        <li><a href="https://wifimonitor.app/fr/comment-bloquer-un-appareil-sur-le-wifi/" hreflang="fr">Français</a></li>
+        <li><a href="https://wifimonitor.app/de/geraet-im-wlan-blockieren/" hreflang="de">Deutsch</a></li>
+        <li><a href="https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/" hreflang="it" aria-current="page">Italiano</a></li>
+        </ul>
+      </details>
+      <a class="btn sm" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener"><span class="long">Installa gratis dallo Store</span><span class="short">Store</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <article>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/it/">WiFi Monitor</a><span>›</span>Guide<span>›</span>Come bloccare un dispositivo dal router</nav>
+      <h1>Come bloccare un dispositivo dal router</h1>
+      <p class="lead">Il blocco vive nel router, non nell'app né nello smartphone. Ti spiego i tre modi che esistono, quale conviene in base al caso e perché due di loro danno un falso senso di sicurezza.</p>
+      <p class="meta">Aggiornato: dicembre 2026 · 7 min di lettura</p>
+      <div class="answer"><p><b>In breve:</b> ci sono tre modi per bloccare un dispositivo: <b>lista nera per MAC</b> (blocchi un indirizzo preciso), <b>lista bianca per MAC</b> (entrano solo gli indirizzi che autorizzi) e <b>controllo genitori per orari</b> (taglia l'accesso in certe fasce). Tutti e tre si configurano nella pagina del router.</p>
+<p>La più usata, la lista nera, è anche la più debole: la MAC si può falsificare e gli smartphone moderni la cambiano da soli. L'unica cosa che taglia davvero l'accesso è <b>cambiare la password e usare WPA3</b>; il blocco serve per gestire casa tua, non come lucchetto.</p></div>
+      
+<figure>
+  <img src="/assets/captura-dispositivos.jpg" alt="Dispositivi connessi con la loro MAC e il produttore" loading="lazy">
+  <figcaption>Prima di bloccare serve il dato che identifica il dispositivo: il suo indirizzo MAC.</figcaption>
+</figure>
+
+<h2>Passo 0: identifica cosa vuoi bloccare</h2>
+<p>Non puoi bloccare «un dispositivo»: blocchi un <strong>indirizzo MAC</strong>. È l'errore più comune, quello che fa bloccare la propria TV senza accorgersene.</p>
+<p>Il motivo per cui conviene identificare prima è semplice: se sbagli indirizzo, blocchi un tuo apparecchio e non te ne accorgi finché non smette di funzionare. Meglio perdere cinque minuti a capire qual è, che passare la serata a chiederti perché la TV non si collega più.</p>
+<p>Ti servono due dati: la MAC del dispositivo e la certezza di quale sia. Il modo rapido per ottenerli è una scansione della rete locale da un PC connesso, che restituisce produttore, IP e MAC di ogni dispositivo connesso.</p>
+<p>Due avvertimenti prima di continuare:</p>
+<ul>
+  <li><strong>L'IP non serve</strong> come identificatore: il router lo riassegna a intervalli e finiresti per bloccare un altro.</li>
+  <li><strong>La MAC di uno smartphone può cambiare</strong> per la funzione di privacy di iOS e Android. Se blocchi la MAC di un iPhone, probabilmente rientrerà con un'altra identità. Bloccare un telefono per MAC raramente funziona più di un giorno.</li>
+</ul>
+
+<h2>Come entrare nella pagina del router</h2>
+<div class="steps">
+  <div class="step"><b class="n">1</b><div><h3>Trova il gateway</h3><p>Su Windows, apri il Prompt dei comandi e scrivi <code>ipconfig</code>. Cerca «Gateway predefinito»: qualcosa come <code>192.168.0.1</code>, <code>192.168.1.1</code> o <code>192.168.100.1</code>. Quello è l'indirizzo del router.</p></div></div>
+  <div class="step"><b class="n">2</b><div><h3>Entra dal browser</h3><p>Scrivi quell'indirizzo nella barra. Chiederà utente e password di amministrazione, che non sono quelli del wifi: di solito si trovano su un'etichetta del modem stesso (a volte <code>admin</code> / <code>admin</code> o la chiave del dispositivo).</p></div></div>
+  <div class="step"><b class="n">3</b><div><h3>Cerca la sezione di controllo accessi</h3><p>Secondo la marca si chiama «Filtro MAC», «Controllo accessi», «Lista di blocco» o «Controllo genitori». Di solito sta sotto WiFi, Rete o Sicurezza.</p></div></div>
+</div>
+<p>Se il modem è dell'operatore, può darsi che l'opzione non esista o sia nascosta: molti modem in fibra consegnano di proposito un'interfaccia ridotta. In quel caso, o chiedi le credenziali di amministratore al provider, o metti il tuo router in modalità bridge. È la seconda opzione che consiglio se vuoi gestire la rete sul serio.</p>
+
+<h2>I tre modi di bloccare, a confronto</h2>
+<table>
+  <tr><th>Metodo</th><th>Cosa fa</th><th>Quando serve</th><th>Debolezza</th></tr>
+  <tr><td><b>Lista nera per MAC</b></td><td>Vieta un indirizzo preciso</td><td>Togliere di mezzo un dispositivo che hai già identificato</td><td>La MAC si falsifica e rientra; lo smartphone cambia MAC da solo</td></tr>
+  <tr><td><b>Lista bianca per MAC</b></td><td>Entrano solo gli indirizzi autorizzati</td><td>Rete piccola e stabile, senza visite</td><td>Mantenerla è noioso; se cambi dispositivo, resti fuori</td></tr>
+  <tr><td><b>Controllo genitori / orari</b></td><td>Taglia l'accesso per fasce o per profilo</td><td>Regolare l'uso in casa, non difendersi da un intruso</td><td>Non impedisce di entrare: spegne solo l'accesso in certe ore</td></tr>
+</table>
+<p>La conclusione pratica: il blocco per MAC è uno strumento di <strong>gestione domestica</strong>, non di sicurezza. Per un intruso vero, funziona un'altra cosa (sezione successiva).</p>
+
+<h2>Quello che taglia davvero l'accesso</h2>
+<ol>
+  <li><strong>Cambia la password del wifi</strong> e scegli WPA2 o WPA3. Cambiandola, tutti si scollegano, incluso l'intruso, e serve la nuova password.</li>
+  <li><strong>Disattiva il WPS.</strong> È il pulsante di associazione; permette di entrare senza password e molti router lo consegnano attivo di fabbrica.</li>
+  <li><strong>Cambia la password di amministrazione del router.</strong> Se è ancora quella dell'etichetta, chiunque sia stato a casa tua può aver lasciato una regola aperta.</li>
+  <li><strong>Usa la rete ospiti</strong> per le visite e per i dispositivi di domotica economici, con l'isolamento dei client attivato. Così ciò che viene compromesso non vede la tua rete principale.</li>
+  <li><strong>Aggiorna il firmware</strong> del router. Un modem di otto anni con vulnerabilità note non si sistema con le liste di blocco.</li>
+</ol>
+<p>Se fai una sola cosa di questo elenco, cambia la password. È l'unica che invalida l'accesso che qualcuno aveva già. Il resto serve a rendere più difficile che il problema si ripresenti la settimana dopo.</p>
+
+<h2>L'ordine giusto quando sospetti un intruso</h2>
+<p>Quando il sospetto è un intruso, la tentazione è cambiare subito la password. In realtà l'ordine conta, perché il cambio di password cancella l'occasione di capire chi c'era. Segui questa sequenza:</p>
+<ol>
+  <li>Identifica il dispositivo e annota la sua MAC: se cambi la password prima, perdi la possibilità di confermare qual era.</li>
+  <li>Fai l'inventario: spegni i tuoi dispositivi uno alla volta finché la riga sparisce dall'elenco.</li>
+  <li>Se quello che avanza non è tuo, cambia la password e disattiva il WPS.</li>
+  <li>Bloccalo per MAC solo se torna dopo il cambio password. Lì ha senso: sai già che è persistente.</li>
+</ol>
+
+<div class="honest">
+  <p><b>Quello che WiFi Monitor fa e quello che non fa:</b> identifica ogni dispositivo connesso con produttore, IP e MAC, e con la versione completa (1,99 USD una tantum) mantiene una lista bianca dei tuoi dispositivi per evidenziare chiunque resti fuori. <b>Non blocca nulla</b>: non entra nel router né cambia la sua configurazione. Il blocco si fa dove è sempre stato, nel modem, con la MAC che l'app ti fornisce. È un'app per Windows 10 e 11, non per smartphone.</p>
+</div>
+
+
+      <div class="cta-band">
+        <h2>Verificalo sulla tua rete</h2>
+        <p>WiFi Monitor esegue questa scansione su Windows e mostra produttore, IP e MAC di ogni dispositivo connesso. È gratis e senza registrazione; Intrusi, Cronologia e Avvisi si sbloccano una volta sola per 1,99 USD.</p>
+        <a class="btn" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener">Installa gratis dallo Store</a>
+        <p class="note">Windows 10 e 11 · L'app non blocca dispositivi e non entra nel modem: identifica ogni dispositivo perché decida tu.</p>
+      </div>
+
+      <section class="rel">
+        <h2>Continua a leggere</h2>
+        <ul>
+          <li><a href="/it/chi-e-connesso-al-mio-wifi/">Chi è connesso al mio WiFi? Come vederlo dal PC</a></li>
+<li><a href="/it/come-capire-se-mi-rubano-il-wifi/">Come capire se mi rubano il WiFi: la prova che funziona</a></li>
+          <li><a href="/it/">Tutto quello che fa l'app</a></li>
+        </ul>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>WiFi Monitor è un prodotto indipendente. Microsoft, Windows e Microsoft Store sono marchi di Microsoft Corporation.</p>
+    <p>© 2026 WiFi Monitor · <a href="/privacidad/">Privacy</a> · <a href="mailto:hola@wifimonitor.app">Contatti</a></p>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('details.lang[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+  });
+</script>
+
+</body>
+</html>

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://wifimonitor.app/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/"/>
@@ -15,7 +15,7 @@
   </url>
   <url>
     <loc>https://wifimonitor.app/en/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/"/>
@@ -28,7 +28,7 @@
   </url>
   <url>
     <loc>https://wifimonitor.app/pt/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/"/>
@@ -41,7 +41,7 @@
   </url>
   <url>
     <loc>https://wifimonitor.app/fr/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/"/>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://wifimonitor.app/de/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/"/>
@@ -67,7 +67,7 @@
   </url>
   <url>
     <loc>https://wifimonitor.app/it/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/"/>
@@ -91,6 +91,10 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/who-is-connected-to-my-wifi-from-pc/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/quem-esta-conectado-ao-meu-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/qui-est-connecte-a-mon-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wer-ist-mit-meinem-wlan-verbunden/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/chi-e-connesso-al-mio-wifi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/"/>
   </url>
   <url>
@@ -98,8 +102,64 @@
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/who-is-connected-to-my-wifi-from-pc/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/who-is-connected-to-my-wifi-from-pc/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/quem-esta-conectado-ao-meu-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/qui-est-connecte-a-mon-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wer-ist-mit-meinem-wlan-verbunden/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/chi-e-connesso-al-mio-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/pt/quem-esta-conectado-ao-meu-wifi/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/who-is-connected-to-my-wifi-from-pc/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/quem-esta-conectado-ao-meu-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/qui-est-connecte-a-mon-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wer-ist-mit-meinem-wlan-verbunden/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/chi-e-connesso-al-mio-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/fr/qui-est-connecte-a-mon-wifi/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/who-is-connected-to-my-wifi-from-pc/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/quem-esta-conectado-ao-meu-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/qui-est-connecte-a-mon-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wer-ist-mit-meinem-wlan-verbunden/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/chi-e-connesso-al-mio-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/de/wer-ist-mit-meinem-wlan-verbunden/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/who-is-connected-to-my-wifi-from-pc/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/quem-esta-conectado-ao-meu-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/qui-est-connecte-a-mon-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wer-ist-mit-meinem-wlan-verbunden/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/chi-e-connesso-al-mio-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/it/chi-e-connesso-al-mio-wifi/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/who-is-connected-to-my-wifi-from-pc/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/quem-esta-conectado-ao-meu-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/qui-est-connecte-a-mon-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wer-ist-mit-meinem-wlan-verbunden/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/chi-e-connesso-al-mio-wifi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/"/>
   </url>
   <url>
@@ -109,6 +169,10 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-tell-if-someone-is-stealing-my-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/como-saber-se-estao-roubando-meu-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/comment-savoir-si-on-me-vole-le-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wlan-wird-gestohlen-erkennen/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/come-capire-se-mi-rubano-il-wifi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/"/>
   </url>
   <url>
@@ -116,8 +180,64 @@
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-tell-if-someone-is-stealing-my-wifi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-tell-if-someone-is-stealing-my-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/como-saber-se-estao-roubando-meu-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/comment-savoir-si-on-me-vole-le-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wlan-wird-gestohlen-erkennen/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/come-capire-se-mi-rubano-il-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/pt/como-saber-se-estao-roubando-meu-wifi/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-tell-if-someone-is-stealing-my-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/como-saber-se-estao-roubando-meu-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/comment-savoir-si-on-me-vole-le-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wlan-wird-gestohlen-erkennen/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/come-capire-se-mi-rubano-il-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/fr/comment-savoir-si-on-me-vole-le-wifi/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-tell-if-someone-is-stealing-my-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/como-saber-se-estao-roubando-meu-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/comment-savoir-si-on-me-vole-le-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wlan-wird-gestohlen-erkennen/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/come-capire-se-mi-rubano-il-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/de/wlan-wird-gestohlen-erkennen/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-tell-if-someone-is-stealing-my-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/como-saber-se-estao-roubando-meu-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/comment-savoir-si-on-me-vole-le-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wlan-wird-gestohlen-erkennen/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/come-capire-se-mi-rubano-il-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/it/come-capire-se-mi-rubano-il-wifi/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-tell-if-someone-is-stealing-my-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/como-saber-se-estao-roubando-meu-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/comment-savoir-si-on-me-vole-le-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wlan-wird-gestohlen-erkennen/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/come-capire-se-mi-rubano-il-wifi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/"/>
   </url>
   <url>
@@ -127,6 +247,10 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/wifi-lento-en-mi-pc/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/wifi-slow-on-my-pc/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/wifi-lento-no-meu-pc/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/wifi-lent-sur-mon-pc/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wlan-langsam-am-pc/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/wifi-lento-sul-mio-pc/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/wifi-lento-en-mi-pc/"/>
   </url>
   <url>
@@ -134,8 +258,64 @@
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/wifi-slow-on-my-pc/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/wifi-lento-en-mi-pc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/wifi-slow-on-my-pc/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/wifi-lento-no-meu-pc/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/wifi-lent-sur-mon-pc/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wlan-langsam-am-pc/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/wifi-lento-sul-mio-pc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/wifi-lento-en-mi-pc/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/pt/wifi-lento-no-meu-pc/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/wifi-lento-en-mi-pc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/wifi-slow-on-my-pc/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/wifi-lento-no-meu-pc/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/wifi-lent-sur-mon-pc/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wlan-langsam-am-pc/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/wifi-lento-sul-mio-pc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/wifi-lento-en-mi-pc/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/fr/wifi-lent-sur-mon-pc/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/wifi-lento-en-mi-pc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/wifi-slow-on-my-pc/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/wifi-lento-no-meu-pc/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/wifi-lent-sur-mon-pc/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wlan-langsam-am-pc/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/wifi-lento-sul-mio-pc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/wifi-lento-en-mi-pc/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/de/wlan-langsam-am-pc/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/wifi-lento-en-mi-pc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/wifi-slow-on-my-pc/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/wifi-lento-no-meu-pc/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/wifi-lent-sur-mon-pc/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wlan-langsam-am-pc/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/wifi-lento-sul-mio-pc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/wifi-lento-en-mi-pc/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/it/wifi-lento-sul-mio-pc/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/wifi-lento-en-mi-pc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/wifi-slow-on-my-pc/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/wifi-lento-no-meu-pc/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/wifi-lent-sur-mon-pc/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wlan-langsam-am-pc/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/wifi-lento-sul-mio-pc/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/wifi-lento-en-mi-pc/"/>
   </url>
   <url>
@@ -145,6 +325,10 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/como-bloquear-dispositivos-no-roteador/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/comment-bloquer-un-appareil-sur-le-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/geraet-im-wlan-blockieren/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/"/>
   </url>
   <url>
@@ -152,8 +336,64 @@
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/como-bloquear-dispositivos-no-roteador/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/comment-bloquer-un-appareil-sur-le-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/geraet-im-wlan-blockieren/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/pt/como-bloquear-dispositivos-no-roteador/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/como-bloquear-dispositivos-no-roteador/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/comment-bloquer-un-appareil-sur-le-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/geraet-im-wlan-blockieren/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/fr/comment-bloquer-un-appareil-sur-le-wifi/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/como-bloquear-dispositivos-no-roteador/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/comment-bloquer-un-appareil-sur-le-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/geraet-im-wlan-blockieren/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/de/geraet-im-wlan-blockieren/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/como-bloquear-dispositivos-no-roteador/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/comment-bloquer-un-appareil-sur-le-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/geraet-im-wlan-blockieren/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/"/>
+  </url>
+  <url>
+    <loc>https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/como-bloquear-dispositivos-no-roteador/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/comment-bloquer-un-appareil-sur-le-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/geraet-im-wlan-blockieren/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/"/>
   </url>
 </urlset>

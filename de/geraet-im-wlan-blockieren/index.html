@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gerät im WLAN blockieren – so geht’s über den Router</title>
+<meta name="description" content="Ein Gerät im WLAN blockieren passiert nicht per App, sondern im Router: die drei Wege, ein Gerät aus dem WLAN zu sperren, wie du in die Oberfläche kommst und warum der MAC-Filter schwächer ist, als er wirkt.">
+<link rel="canonical" href="https://wifimonitor.app/de/geraet-im-wlan-blockieren/">
+<link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/">
+<link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/">
+<link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/como-bloquear-dispositivos-no-roteador/">
+<link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/comment-bloquer-un-appareil-sur-le-wifi/">
+<link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/geraet-im-wlan-blockieren/">
+<link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/">
+<link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/">
+<meta name="theme-color" content="#0a0f1a">
+<link rel="icon" href="/assets/icono.png" type="image/png">
+<link rel="stylesheet" href="/assets/guia.css?v=20261211b">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Gerät im WLAN blockieren – so geht’s über den Router">
+<meta property="og:description" content="Ein Gerät im WLAN blockieren passiert nicht per App, sondern im Router: die drei Wege, ein Gerät aus dem WLAN zu sperren, wie du in die Oberfläche kommst und warum der MAC-Filter schwächer ist, als er wirkt.">
+<meta property="og:image" content="https://wifimonitor.app/assets/captura-dispositivos.jpg">
+<meta property="og:url" content="https://wifimonitor.app/de/geraet-im-wlan-blockieren/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gerät im WLAN blockieren – so geht’s über den Router">
+<meta name="twitter:description" content="Ein Gerät im WLAN blockieren passiert nicht per App, sondern im Router: die drei Wege, ein Gerät aus dem WLAN zu sperren, wie du in die Oberfläche kommst und warum der MAC-Filter schwächer ist, als er wirkt.">
+<meta name="twitter:image" content="https://wifimonitor.app/assets/captura-dispositivos.jpg">
+
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Gerät im WLAN blockieren – so geht’s über den Router",
+  "description": "Ein Gerät im WLAN blockieren passiert nicht per App, sondern im Router: die drei Wege, ein Gerät aus dem WLAN zu sperren, wie du in die Oberfläche kommst und warum der MAC-Filter schwächer ist, als er wirkt.",
+  "inLanguage": "de",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "author": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "mainEntityOfPage": {
+   "@type": "WebPage",
+   "@id": "https://wifimonitor.app/de/geraet-im-wlan-blockieren/"
+  },
+  "image": "https://wifimonitor.app/assets/captura-dispositivos.jpg",
+  "about": {
+   "@type": "SoftwareApplication",
+   "name": "WiFi Monitor",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Windows 10, Windows 11"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "WiFi Monitor",
+    "item": "https://wifimonitor.app/de/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Gerät im WLAN blockieren – so geht’s über den Router",
+    "item": "https://wifimonitor.app/de/geraet-im-wlan-blockieren/"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "de",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Kann ich ein Gerät vom Handy aus sperren?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Vom Handy aus kannst du im Browser in die Router-Oberfläche gehen und dasselbe tun wie am PC, wenn du Adresse und Admin-Zugangsdaten kennst. Apps, die versprechen, „vom Handy aus zu sperren“, öffnen in Wirklichkeit genau diese Oberfläche für dich."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Funktioniert das Sperren per MAC bei einem Fremden?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Wenig und nur kurz. Die MAC-Adresse lässt sich in zwei Minuten fälschen, und moderne Handys ändern sie aus Datenschutzgründen von selbst. Es dient der Verwaltung deiner eigenen Geräte, nicht der Abwehr: Bei einem Fremden ist der Passwortwechsel mit WPA3 das Wirksame."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Warum finde ich den MAC-Filter in meinem Router nicht?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Weil viele Anbieter-Router eine abgespeckte Oberfläche ausliefern und die Funktion fehlt. Die Auswege: die Admin-Zugangsdaten beim Anbieter holen oder einen eigenen Router in den Bridge-Modus setzen und von dort verwalten."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Ist die weiße Liste sicherer als die schwarze Liste?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Ja, weil nur freigegebene Geräte hineinkommen, aber sie ist unbequem: Jeder Besuch und jedes neue Gerät erfordert, dass du es einträgst. In einer Wohnung mit fünfzehn Geräten und häufigem Besuch wird sie mehr Arbeit als Nutzen."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Was ist der Unterschied zwischen Sperren und Kindersicherung?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Sperren verhindert, dass ein Gerät ins Netz kommt. Die Kindersicherung lässt das Gerät herein, kappt aber den Internetzugang zu bestimmten Zeiten oder Seiten. Gegen einen Fremden hilft das zweite nicht: Er bleibt mit deinem Netz verbunden."
+    }
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="/de/"><img src="/assets/icono.png" alt="">WiFi Monitor</a>
+    <div class="hdr-r">
+      <details class="lang">
+        <summary>DE<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul>
+        <li><a href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/" hreflang="es">Español</a></li>
+        <li><a href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/" hreflang="en">English</a></li>
+        <li><a href="https://wifimonitor.app/pt/como-bloquear-dispositivos-no-roteador/" hreflang="pt">Português</a></li>
+        <li><a href="https://wifimonitor.app/fr/comment-bloquer-un-appareil-sur-le-wifi/" hreflang="fr">Français</a></li>
+        <li><a href="https://wifimonitor.app/de/geraet-im-wlan-blockieren/" hreflang="de" aria-current="page">Deutsch</a></li>
+        <li><a href="https://wifimonitor.app/it/come-bloccare-un-dispositivo-dal-router/" hreflang="it">Italiano</a></li>
+        </ul>
+      </details>
+      <a class="btn sm" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener"><span class="long">Kostenlos aus dem Store installieren</span><span class="short">Store</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <article>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/de/">WiFi Monitor</a><span>›</span>Ratgeber<span>›</span>Gerät im WLAN blockieren – so geht’s über den Router</nav>
+      <h1>Gerät im WLAN blockieren – so geht’s über den Router</h1>
+      <p class="lead">Das Sperren wohnt im Router, nicht in der App und nicht im Handy. Ich erkläre dir die drei Wege, die es gibt, welcher je nach Fall passt und warum zwei davon nur ein trügerisches Sicherheitsgefühl liefern.</p>
+      <p class="meta">Aktualisiert: Dezember 2026 · 7 Min Min. Lesezeit</p>
+      <div class="answer"><p><b>Kurz gesagt:</b> Es gibt drei Wege, ein Gerät aus dem WLAN zu sperren: die <b>schwarze Liste per MAC</b> (du verbietest eine bestimmte Adresse), die <b>weiße Liste per MAC</b> (nur freigegebene Adressen dürfen rein) und die <b>Kindersicherung per Zeitplan</b> (schneidet den Zugang zu bestimmten Zeiten ab). Alle drei richtest du in der Router-Oberfläche ein.</p>
+<p>Der am häufigsten genutzte Weg, die schwarze Liste, ist zugleich der schwächste: Die MAC lässt sich fälschen, und moderne Handys ändern sie von selbst. Was den Zugang wirklich kappt, ist <b>Passwort wechseln und WPA3 nutzen</b>; das Sperren dient der Verwaltung deines eigenen Haushalts, nicht als Schloss.</p></div>
+      
+<figure>
+  <img src="/assets/captura-dispositivos.jpg" alt="Verbundene Geräte mit MAC und Hersteller" loading="lazy">
+  <figcaption>Bevor du sperrst, brauchst du die Angabe, die das Gerät identifiziert: seine MAC-Adresse.</figcaption>
+</figure>
+
+<h2>Schritt 0: Bestimme, was du sperren willst</h2>
+<p>Du kannst nicht „ein Gerät“ sperren: Du sperrst eine <strong>MAC-Adresse</strong>. Das ist der häufigste Fehler – und der, bei dem Leute aus Versehen den eigenen Fernseher sperren.</p>
+<p>Du brauchst zwei Angaben: die MAC des Geräts und die Sicherheit, um welches es sich handelt. Der schnelle Weg dahin ist ein Scan des lokalen Netzes von einem verbundenen PC aus, der dir Hersteller, IP und MAC jedes verbundenen Geräts liefert.</p>
+<p>Zwei Warnungen, bevor du weitergehst:</p>
+<ul>
+  <li><strong>Die IP taugt nicht</strong> als Kennung: Der Router vergibt sie immer wieder neu, und am Ende sperrst du einen anderen.</li>
+  <li><strong>Die MAC eines Handys kann sich ändern</strong> durch die Privatsphäre-Funktion von iOS und Android. Sperrst du die MAC eines iPhones, kommt es wahrscheinlich mit anderer Identität wieder rein. Ein Handy per MAC zu sperren funktioniert selten länger als einen Tag.</li>
+</ul>
+<p>Genau deshalb lohnt sich der Blick auf die vollständige Liste, bevor du irgendetwas im Router änderst. Ein Scan zeigt dir nicht nur die MAC, sondern auch den Hersteller – und damit, ob es sich um dein eigenes Tablet oder um etwas handelt, das du noch nie gesehen hast.</p>
+
+<h2>So kommst du in die Router-Oberfläche</h2>
+<div class="steps">
+  <div class="step"><b class="n">1</b><div><h3>Finde das Standardgateway heraus</h3><p>Öffne unter Windows die Eingabeaufforderung und tippe <code>ipconfig</code>. Such den Eintrag „Standardgateway“: etwas wie <code>192.168.0.1</code>, <code>192.168.1.1</code> oder <code>192.168.100.1</code>. Das ist die Adresse des Routers.</p></div></div>
+  <div class="step"><b class="n">2</b><div><h3>Im Browser anmelden</h3><p>Tipp die Adresse in die Adresszeile. Gefragt werden Admin-Benutzer und -Passwort, nicht die des WLANs: Sie stehen meist auf einem Aufkleber am Gerät (manchmal <code>admin</code> / <code>admin</code> oder das Gerätepasswort).</p></div></div>
+  <div class="step"><b class="n">3</b><div><h3>Such den Bereich Zugriffskontrolle</h3><p>Je nach Marke heißt er „MAC-Filter“, „Zugriffskontrolle“, „Sperrliste“ oder „Kindersicherung“. Meist liegt er unter WLAN, Netzwerk oder Sicherheit.</p></div></div>
+</div>
+<p>Ist der Router vom Anbieter, kann die Option fehlen oder versteckt sein: Viele Glasfaser-Router liefern bewusst eine abgespeckte Oberfläche. In dem Fall holst du dir entweder die Admin-Zugangsdaten beim Anbieter oder setzt deinen eigenen Router in den Bridge-Modus. Diese zweite Option ist die, die ich empfehle, wenn du das Netz ernsthaft verwalten willst.</p>
+
+<h2>Die drei Wege zu sperren, im Vergleich</h2>
+<table>
+  <tr><th>Methode</th><th>Was sie tut</th><th>Wann sie hilft</th><th>Schwäche</th></tr>
+  <tr><td><b>Schwarze Liste per MAC</b></td><td>Verbietet eine bestimmte Adresse</td><td>Ein einzelnes, bereits identifiziertes Gerät entfernen</td><td>MAC lässt sich fälschen; das Handy wechselt sie von selbst</td></tr>
+  <tr><td><b>Weiße Liste per MAC</b></td><td>Nur freigegebene Adressen dürfen rein</td><td>Kleines, stabiles Netz ohne Besuch</td><td>Pflege ist mühsam; neue Geräte musst du erst freischalten</td></tr>
+  <tr><td><b>Kindersicherung / Zeitplan</b></td><td>Schneidet den Zugang nach Zeitfenstern oder Profilen</td><td>Nutzung im Haus regeln, nicht Abwehr eines Fremden</td><td>Verhindert keinen Zugang, schaltet ihn nur zu bestimmten Zeiten aus</td></tr>
+</table>
+<p>Das praktische Fazit: Der MAC-Filter ist ein Werkzeug der <strong>Haushaltsverwaltung</strong>, keins der Sicherheit. Für einen echten Fremden hilft etwas anderes (nächster Abschnitt).</p>
+<p>Für den Alltag heißt das: Die schwarze Liste reicht, um ein einzelnes Gerät aus dem Weg zu räumen, etwa eine alte Spielekonsole der Kinder. Die weiße Liste lohnt sich nur in kleinen, stabilen Netzen. Und den Zeitplan nutzt du für Regeln im Haushalt, nicht für Sicherheit.</p>
+
+<h2>Was den Zugang wirklich kappt</h2>
+<p>Wenn dein Ziel nicht Verwaltung ist, sondern jemanden wirklich auszusperren, ist die Liste der wirksamen Maßnahmen kurz und eindeutig:</p>
+<ol>
+  <li><strong>Wechsle das WLAN-Passwort</strong> und wähle WPA2 oder WPA3. Beim Wechsel fliegen alle raus, auch der Fremde, und er braucht das neue Passwort.</li>
+  <li><strong>Schalte WPS aus.</strong> Es ist die Koppeltaste; sie lässt ohne Passwort rein, und viele Router aktivieren sie ab Werk.</li>
+  <li><strong>Ändere das Admin-Passwort des Routers.</strong> Steht es noch wie auf dem Aufkleber, konnte jeder, der mal bei dir war, eine offene Regel hinterlassen.</li>
+  <li><strong>Nutze das Gastnetz</strong> für Besuch und günstige Smart-Home-Geräte, mit aktiver Client-Isolation. So sieht das, was kompromittiert wird, dein Hauptnetz nicht.</li>
+  <li><strong>Aktualisiere die Firmware</strong> des Routers. Ein acht Jahre alter Router mit bekannten Lücken heilt nicht durch Sperrlisten.</li>
+</ol>
+<p>Machst du nur eine Sache aus dieser Liste, dann den Passwortwechsel. Nur das entwertet den Zugang, den jemand schon hatte.</p>
+<p>Der MAC-Filter allein hält niemanden ab, der dein WLAN-Passwort kennt. Er ist das Extra obendrauf, nicht die erste Verteidigungslinie – die bleibt das Passwort.</p>
+
+<h2>Die richtige Reihenfolge bei Verdacht auf einen Fremden</h2>
+<ol>
+  <li>Identifiziere das Gerät und notier seine MAC: Wechselst du das Passwort vorher, verlierst du die Chance zu bestätigen, welches es war.</li>
+  <li>Gleich die Bestandsliste ab: Schalte deine Geräte einzeln aus, bis die Zeile aus der Liste verschwindet.</li>
+  <li>Ist das Übrige nicht deins, wechsle das Passwort und schalte WPS aus.</li>
+  <li>Sperr es per MAC nur, wenn es nach dem Passwortwechsel wiederkommt. Dann ergibt es Sinn: Du weißt, dass es hartnäckig ist.</li>
+</ol>
+
+<div class="honest">
+  <p><b>Was WiFi Monitor tut – und was nicht:</b> Es identifiziert jedes verbundene Gerät mit Hersteller, IP und MAC, und mit der Vollversion (einmalig 1,99 USD) pflegt es eine Positivliste deiner Geräte, um alles außerhalb davon zu markieren. <b>Es sperrt nichts</b>: Es geht nicht in den Router und ändert dessen Einstellungen nicht. Das Sperren passiert wie immer im Router, mit der MAC, die dir die App zeigt. Es ist eine App für Windows 10 und 11, keine Handy-App.</p>
+</div>
+
+
+      <div class="cta-band">
+        <h2>Prüf es in deinem eigenen Netz</h2>
+        <p>WiFi Monitor führt diesen Scan unter Windows aus und zeigt Hersteller, IP und MAC jedes verbundenen Geräts. Kostenlos und ohne Konto; Intruder, Verlauf und Alarme werden einmalig für 1,99 USD freigeschaltet.</p>
+        <a class="btn" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener">Kostenlos aus dem Store installieren</a>
+        <p class="note">Windows 10 und 11 · Die App blockiert keine Geräte und greift nicht in den Router ein: sie erkennt jedes Gerät, damit du entscheiden kannst.</p>
+      </div>
+
+      <section class="rel">
+        <h2>Weiterlesen</h2>
+        <ul>
+          <li><a href="/de/wer-ist-mit-meinem-wlan-verbunden/">Wer ist mit meinem WLAN verbunden? So siehst du es am PC</a></li>
+<li><a href="/de/wlan-wird-gestohlen-erkennen/">Wird dein WLAN gestohlen? So erkennst du es</a></li>
+          <li><a href="/de/">Alles, was die App kann</a></li>
+        </ul>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>WiFi Monitor ist ein unabhängiges Produkt. Microsoft, Windows und Microsoft Store sind Marken der Microsoft Corporation.</p>
+    <p>© 2026 WiFi Monitor · <a href="/privacidad/">Datenschutz</a> · <a href="mailto:hola@wifimonitor.app">Kontakt</a></p>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('details.lang[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+  });
+</script>
+
+</body>
+</html>

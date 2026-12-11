@@ -26,10 +26,17 @@ header .wrap{display:flex;align-items:center;gap:12px;justify-content:space-betw
 .btn:hover{filter:brightness(1.07);text-decoration:none}
 .btn.sm{padding:7px 12px;font-size:.9rem}
 .btn .short{display:none}
-.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--fg);box-shadow:none}
-.btn.ghost:hover{border-color:#34476a}
-.idioma{font-size:.88rem;color:var(--mut);border:1px solid var(--line);border-radius:9px;padding:6px 10px}
-
+.idioma{font-size:.86rem;color:var(--mut);border:1px solid var(--line);border-radius:9px;padding:6px 9px}
+details.lang{position:relative;background:none;border:0;padding:0;margin:0}
+details.lang summary{list-style:none;display:flex;align-items:center;gap:6px;font-size:.86rem;font-weight:600;
+  color:var(--fg);border:1px solid var(--line);border-radius:9px;padding:6px 10px;user-select:none;cursor:pointer}
+details.lang summary::-webkit-details-marker{display:none}
+details.lang summary svg{width:13px;height:13px;flex:none}
+details.lang ul{position:absolute;right:0;top:calc(100% + 6px);list-style:none;margin:0;padding:6px;min-width:150px;
+  background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.4);z-index:20}
+details.lang li a{display:block;padding:7px 10px;border-radius:8px;color:var(--fg);font-size:.9rem}
+details.lang li a:hover{background:var(--bg2);text-decoration:none}
+details.lang li a[aria-current="page"]{color:var(--acc);font-weight:650}
 main{padding:34px 0 10px}
 .crumbs{font-size:.85rem;color:var(--mut);margin:0 0 18px}
 .crumbs a{color:var(--mut)}
@@ -52,7 +59,6 @@ figcaption{color:var(--mut);font-size:.9rem;margin-top:9px}
 .answer{background:linear-gradient(180deg,#101c30,#0e1728);border:1px solid #2b4a72;
   border-left:3px solid var(--acc);border-radius:12px;padding:18px 20px;margin:0 0 26px}
 .answer p:last-child{margin:0}
-.answer b{color:#fff}
 .honest{background:linear-gradient(180deg,#101c30,#0e1728);border:1px solid var(--line);
   border-radius:var(--r);padding:20px;margin:26px 0}
 .honest b{color:var(--ok)}
@@ -85,8 +91,9 @@ details p:last-child{margin-bottom:0}
 footer{border-top:1px solid var(--line);margin-top:44px;padding:30px 0;color:var(--mut);font-size:.86rem}
 footer p{margin:0 0 8px}
 footer a{color:var(--mut);text-decoration:underline}
-@media(max-width:560px){
+@media(max-width:640px){
   .btn .long{display:none}.btn .short{display:inline}
+  details.lang summary{font-size:.8rem;padding:6px 8px}
   main{padding-top:24px}
   table{font-size:.88rem}
   th,td{padding:8px 9px}

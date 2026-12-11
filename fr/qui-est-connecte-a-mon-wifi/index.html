@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qui est connecté à mon WiFi ? Comment le voir depuis un PC</title>
+<meta name="description" content="Comment voir la vraie liste des appareils connectés à votre WiFi depuis Windows, avec fabricant, IP et MAC, sans entrer dans la box. Ce que signifient les noms bizarres et quoi faire si un appareil est en trop.">
+<link rel="canonical" href="https://wifimonitor.app/fr/qui-est-connecte-a-mon-wifi/">
+<link rel="alternate" hreflang="es" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/">
+<link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/who-is-connected-to-my-wifi-from-pc/">
+<link rel="alternate" hreflang="pt" href="https://wifimonitor.app/pt/quem-esta-conectado-ao-meu-wifi/">
+<link rel="alternate" hreflang="fr" href="https://wifimonitor.app/fr/qui-est-connecte-a-mon-wifi/">
+<link rel="alternate" hreflang="de" href="https://wifimonitor.app/de/wer-ist-mit-meinem-wlan-verbunden/">
+<link rel="alternate" hreflang="it" href="https://wifimonitor.app/it/chi-e-connesso-al-mio-wifi/">
+<link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/">
+<meta name="theme-color" content="#0a0f1a">
+<link rel="icon" href="/assets/icono.png" type="image/png">
+<link rel="stylesheet" href="/assets/guia.css?v=20261211b">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Qui est connecté à mon WiFi ? Comment le voir depuis un PC">
+<meta property="og:description" content="Comment voir la vraie liste des appareils connectés à votre WiFi depuis Windows, avec fabricant, IP et MAC, sans entrer dans la box. Ce que signifient les noms bizarres et quoi faire si un appareil est en trop.">
+<meta property="og:image" content="https://wifimonitor.app/assets/captura-dispositivos.jpg">
+<meta property="og:url" content="https://wifimonitor.app/fr/qui-est-connecte-a-mon-wifi/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Qui est connecté à mon WiFi ? Comment le voir depuis un PC">
+<meta name="twitter:description" content="Comment voir la vraie liste des appareils connectés à votre WiFi depuis Windows, avec fabricant, IP et MAC, sans entrer dans la box. Ce que signifient les noms bizarres et quoi faire si un appareil est en trop.">
+<meta name="twitter:image" content="https://wifimonitor.app/assets/captura-dispositivos.jpg">
+
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Qui est connecté à mon WiFi ? Comment le voir depuis un PC",
+  "description": "Comment voir la vraie liste des appareils connectés à votre WiFi depuis Windows, avec fabricant, IP et MAC, sans entrer dans la box. Ce que signifient les noms bizarres et quoi faire si un appareil est en trop.",
+  "inLanguage": "fr",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "author": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "mainEntityOfPage": {
+   "@type": "WebPage",
+   "@id": "https://wifimonitor.app/fr/qui-est-connecte-a-mon-wifi/"
+  },
+  "image": "https://wifimonitor.app/assets/captura-dispositivos.jpg",
+  "about": {
+   "@type": "SoftwareApplication",
+   "name": "WiFi Monitor",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Windows 10, Windows 11"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "WiFi Monitor",
+    "item": "https://wifimonitor.app/fr/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Qui est connecté à mon WiFi ? Comment le voir depuis un PC",
+    "item": "https://wifimonitor.app/fr/qui-est-connecte-a-mon-wifi/"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "fr",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Puis-je voir qui est connecté à mon WiFi depuis un téléphone ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Oui, avec des applications Android ou iOS, mais avec une limite importante : iOS ne permet pas le même type de scan du réseau local, donc les applications iPhone affichent souvent moins que ce qui existe. Depuis un PC sous Windows, vous voyez la liste complète, ce qu'il faut pour faire l'inventaire de votre maison."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Pourquoi des appareils que je ne reconnais pas apparaissent-ils alors que ma clé est forte ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Pour trois raisons habituelles : quelqu'un de la maison a connecté un nouvel appareil, l'un de vos équipements utilise une MAC privée et apparaît sous une autre identité, ou il y a un répéteur ou un CPL avec sa propre interface. Avant de penser à un intrus, éteignez les vôtres un par un et rafraîchissez la liste."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "L'application a-t-elle besoin du mot de passe de la box ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Non. Elle n'entre pas dans la page du routeur et ne demande aucune identité : elle travaille avec ce que le réseau local expose tout seul. C'est aussi pour ça qu'elle ne peut ni bloquer ni déconnecter des appareils ; ça se fait sur la box."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "À quelle fréquence peut-on vérifier la liste ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Autant que vous voulez. Le scan est léger et ne perturbe pas le réseau. Si vous voulez être prévenu quand un appareil apparaît hors de votre liste, cela fait partie de la version complète (Intrus et Alertes, 1,99 USD une seule fois), et cela fonctionne avec l'application ouverte."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Un intrus peut-il se cacher de la liste ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Un appareil connecté à votre réseau apparaît dans la table du routeur ; se cacher totalement n'est pas simple. Ce qui arrive, c'est qu'il apparaisse avec une MAC aléatoire et un fabricant générique, ce qui embrouille les gens — pas qu'il soit invisible."
+    }
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="/fr/"><img src="/assets/icono.png" alt="">WiFi Monitor</a>
+    <div class="hdr-r">
+      <details class="lang">
+        <summary>FR<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul>
+        <li><a href="https://wifimonitor.app/quien-esta-conectado-a-mi-wifi/" hreflang="es">Español</a></li>
+        <li><a href="https://wifimonitor.app/en/who-is-connected-to-my-wifi-from-pc/" hreflang="en">English</a></li>
+        <li><a href="https://wifimonitor.app/pt/quem-esta-conectado-ao-meu-wifi/" hreflang="pt">Português</a></li>
+        <li><a href="https://wifimonitor.app/fr/qui-est-connecte-a-mon-wifi/" hreflang="fr" aria-current="page">Français</a></li>
+        <li><a href="https://wifimonitor.app/de/wer-ist-mit-meinem-wlan-verbunden/" hreflang="de">Deutsch</a></li>
+        <li><a href="https://wifimonitor.app/it/chi-e-connesso-al-mio-wifi/" hreflang="it">Italiano</a></li>
+        </ul>
+      </details>
+      <a class="btn sm" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener"><span class="long">Installer gratuitement depuis le Store</span><span class="short">Store</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <article>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/fr/">WiFi Monitor</a><span>›</span>Guides<span>›</span>Qui est connecté à mon WiFi ? Comment le voir depuis un PC</nav>
+      <h1>Qui est connecté à mon WiFi ? Comment le voir depuis un PC</h1>
+      <p class="lead">La page de la box vous dit qu'il y a sept appareils, mais elle les appelle <code>android-a8f2c91</code> et <code>unknown-device</code>. Depuis un PC sous Windows, vous pouvez voir qui utilise votre WiFi et la liste des appareils connectés à votre réseau : fabricant, IP et MAC pour chacun.</p>
+      <p class="meta">Mis à jour: décembre 2026 · 7 min de lecture</p>
+      <div class="answer"><p><b>En bref :</b> pour voir qui est connecté à mon WiFi depuis un PC, un scan du réseau local renvoie la liste des appareils connectés avec leur IP, leur MAC et le fabricant de leur carte réseau (Samsung, Apple, TP-Link, Espressif…). C'est ce qui transforme un nom illisible en appareil identifiable.</p>
+<p>La page de la box affiche les mêmes appareils, mais presque toujours sans le fabricant et avec des noms attribués par le routeur. Et un détail que presque personne ne mentionne : les téléphones récents utilisent une <b>adresse MAC aléatoire</b>, donc le fabricant peut ne pas correspondre au téléphone.</p></div>
+      <figure>
+  <img src="/assets/captura-dispositivos.jpg" alt="Liste des appareils connectés avec fabricant, IP et MAC dans WiFi Monitor" loading="lazy">
+  <figcaption>Chaque appareil avec son fabricant, son IP et sa MAC. La colonne qui change tout est celle du fabricant.</figcaption>
+</figure>
+
+<h2>Pourquoi la liste de la box ne dit pas qui est qui</h2>
+<p>Les box des opérateurs affichent bien les appareils connectés. Le problème, c'est la façon dont elles les nomment : le nom affiché est le <strong>nom d'hôte</strong> que l'appareil s'est attribué via DHCP, et beaucoup d'appareils ne s'identifient pas, ou le font avec un simple code.</p>
+<p>Résultat : vous voyez une ligne <code>android-a8f2c91</code>, une autre <code>DESKTOP-4KP91</code> et une autre <code>unknown-device</code>. Vous savez qu'il y a trois appareils, mais pas lesquels. Sur une box fibre classique, cette liste peut atteindre quinze lignes sans jamais vous dire « c'est la télé de la chambre ».</p>
+<p>Il y a trois données qui permettent d'identifier un appareil :</p>
+<ul>
+  <li><strong>Le fabricant</strong>, déduit des trois premiers octets de la MAC (l'OUI). C'est l'indice le plus utile : il distingue un téléviseur Samsung d'une imprimante HP.</li>
+  <li><strong>L'adresse MAC complète</strong>, la carte d'identité de la carte réseau. Si le même appareil apparaît avec deux MAC différentes, ce sont deux interfaces (par exemple le même portable en WiFi et en câble).</li>
+  <li><strong>L'IP</strong>, qui change à chaque redistribution du routeur ; elle sert à trier, pas à reconnaître.</li>
+</ul>
+
+<h2>Comment voir qui utilise mon WiFi depuis un PC, étape par étape</h2>
+<div class="steps">
+  <div class="step"><b class="n">1</b><div><h3>Ouvrez l'application sur le PC connecté à ce réseau</h3><p>WiFi Monitor scanne le réseau local de la machine sur laquelle il tourne. Ni clé de box ni page d'administration.</p></div></div>
+  <div class="step"><b class="n">2</b><div><h3>Lisez la liste par fabricant</h3><p>Vous verrez chaque appareil avec son fabricant, son IP et sa MAC, plus un résumé par type (TV, téléphone, imprimante, ordinateur). Ceux que vous ne reconnaissez pas sont ceux qu'il faut retrouver.</p></div></div>
+  <div class="step"><b class="n">3</b><div><h3>Contre-vérifiez gratuitement si vous voulez</h3><p>Sans rien installer, <code>arp -a</code> dans l'invite de commandes affiche la table des voisins du PC. C'est une liste partielle : seuls les appareils avec lesquels votre PC a échangé du trafic récemment y figurent, et sans fabricant.</p></div></div>
+</div>
+<p>C'est pour ça que l'application fait un balayage actif au lieu de lire la table ARP : la table du système est trop courte et embrouille plus qu'elle n'éclaire quand des appareils restent silencieux, comme une caméra ou une prise connectée.</p>
+
+<h2>Identifier l'appareil que vous ne reconnaissez pas</h2>
+<p>Avec le fabricant sous les yeux, on passe de la devinette à l'élimination. La méthode, dans l'ordre :</p>
+<ol>
+  <li><strong>Comptez ce qui devrait être là.</strong> Dans une maison avec deux téléphones, une télé, une tablette, un portable et une imprimante, il y a six appareils, pas huit. La différence, c'est ce que vous cherchez.</li>
+  <li><strong>Éteignez un par un.</strong> Coupez le WiFi de la télé et rafraîchissez la liste. Si une ligne disparaît, c'était elle. C'est lent, mais ça ne rate jamais.</li>
+  <li><strong>Regardez le fabricant avant le nom.</strong> Un « Espressif » est souvent un appareil de domotique bon marché ; un « Tuya » est une ampoule ou une prise connectée ; un « Apple » dans une maison sans produits Apple mérite qu'on s'y attarde.</li>
+  <li><strong>Méfiez-vous des noms qui ressemblent à une personne.</strong> Si un appareil s'appelle « Jean-PC » et que personne ne s'appelle Jean chez vous, ce nom a été saisi par quelqu'un lors de la configuration.</li>
+</ol>
+
+<h3>Le détail de la MAC aléatoire que presque personne ne mentionne</h3>
+<p>Depuis iOS 14 et Android 10, les téléphones utilisent une adresse MAC privée qui change selon le réseau. Deux conséquences pratiques :</p>
+<ul>
+  <li>Le fabricant déduit de cette MAC peut ressortir générique, voire faux.</li>
+  <li>Un même téléphone peut apparaître comme deux appareils différents s'il a changé de MAC, ou « disparaître » de la liste et revenir sous une autre identité.</li>
+</ul>
+<p>Si le compte est faux d'un ou deux appareils, avant de vous alarmer, vérifiez dans les réglages du téléphone s'il utilise une « adresse MAC privée » pour ce réseau. Beaucoup de faux intrus sont le téléphone de la maison avec une identité tournante.</p>
+
+<h2>Combien d'appareils connectés, c'est normal ?</h2>
+<p>Plus que ce que l'on croit. Un foyer de deux adultes compte souvent entre 8 et 15 appareils, car chaque téléviseur, console, enceinte, ampoule et prise connectée compte pour un. Une maison domotisée dépasse facilement les vingt.</p>
+<table>
+  <tr><th>Type de foyer</th><th>Appareils attendus</th><th>Remarque</th></tr>
+  <tr><td>Couple, sans domotique</td><td><b>6 – 10</b></td><td>Deux téléphones, portables, TV, peut-être une console</td></tr>
+  <tr><td>Famille avec enfants</td><td><b>10 – 18</b></td><td>Tablettes, consoles, montres, caméras</td></tr>
+  <tr><td>Maison domotisée</td><td><b>15 – 30</b></td><td>Ampoules, prises, aspirateur, caméras</td></tr>
+</table>
+<p>Donc « je vois beaucoup d'appareils » n'est pas une preuve de vol. La preuve, c'est un appareil que vous n'arrivez pas à situer après avoir éteint tout ce qui vous appartient.</p>
+
+<h2>Si un appareil est en trop : quoi faire et dans quel ordre</h2>
+<ol>
+  <li><strong>Confirmez qu'il n'est pas à vous</strong> avec la méthode éteindre puis rafraîchir. Un répéteur de signal ou un adaptateur CPL avec WiFi apparaissent aussi comme des appareils et s'oublient facilement.</li>
+  <li><strong>Changez la clé du WiFi</strong> sur la box, en WPA2 ou WPA3. C'est la seule chose qui coupe vraiment l'accès. Faites-le depuis la page du routeur, en câble si possible.</li>
+  <li><strong>Désactivez le WPS</strong> s'il est activé. C'est le bouton d'appairage, et aussi la porte d'entrée la plus simple sans la clé.</li>
+  <li><strong>Vérifiez le réseau invité</strong> et le WiFi de la télé ou du décodeur : il existe parfois un second réseau avec une vieille clé oubliée.</li>
+  <li><strong>Notez la MAC de l'appareil en trop</strong> avant de changer quoi que ce soit. S'il revient après le changement de clé, vous savez lequel c'est et vous pouvez le bloquer par MAC sur la box.</li>
+</ol>
+<p>Bloquer par MAC n'est pas infaillible — on peut la falsifier — mais ça augmente sérieusement le coût pour un voisin qui a la clé. Ce qu'aucune application de bureau ne fera, c'est bloquer l'appareil à votre place : le blocage vit dans le routeur.</p>
+
+<div class="honest">
+  <p><b>Ce que WiFi Monitor ne fait pas</b>, pour éviter les mauvaises surprises : il ne bloque aucun appareil et ne modifie rien dans votre box, il se contente de lire le réseau pour vous le montrer. Il ne donne pas le nom de la personne derrière un appareil, parce que ça n'existe pas sur le réseau : les appareils s'identifient par fabricant et par MAC. Il ne répartit pas la consommation par appareil. Et les alertes de nouvel appareil arrivent pendant que l'application est ouverte, pas la fenêtre fermée.</p>
+  <p>C'est une application pour <b>PC sous Windows 10 et 11</b>, pas pour téléphone, et le PC doit être allumé et connecté au réseau que vous voulez vérifier.</p>
+</div>
+
+
+      <div class="cta-band">
+        <h2>Vérifiez sur votre propre réseau</h2>
+        <p>WiFi Monitor effectue ce scan sous Windows et affiche le fabricant, l'adresse IP et l'adresse MAC de chaque appareil connecté. C'est gratuit et sans compte ; Intrus, Historique et Alertes se débloquent une seule fois pour 1,99 USD.</p>
+        <a class="btn" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener">Installer gratuitement depuis le Store</a>
+        <p class="note">Windows 10 et 11 · L'application ne bloque aucun appareil et ne touche pas à votre box : elle identifie chaque appareil pour que vous décidiez.</p>
+      </div>
+
+      <section class="rel">
+        <h2>À lire ensuite</h2>
+        <ul>
+          <li><a href="/fr/comment-savoir-si-on-me-vole-le-wifi/">Comment savoir si on me vole le WiFi : le test qui fonctionne</a></li>
+<li><a href="/fr/wifi-lent-sur-mon-pc/">WiFi lent sur mon PC : le réseau ou la machine ?</a></li>
+          <li><a href="/fr/">Tout ce que fait l'application</a></li>
+        </ul>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>WiFi Monitor est un produit indépendant. Microsoft, Windows et Microsoft Store sont des marques de Microsoft Corporation.</p>
+    <p>© 2026 WiFi Monitor · <a href="/privacidad/">Confidentialité</a> · <a href="mailto:hola@wifimonitor.app">Contact</a></p>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('details.lang[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+  });
+</script>
+
+</body>
+</html>
