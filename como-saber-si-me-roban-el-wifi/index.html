@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo saber si te roban el WiFi: la prueba que sirve</title>
+<meta name="description" content="Las señales que casi nadie interpreta bien y la prueba que sí demuestra si alguien está usando tu WiFi: contar dispositivos, cuadrarlos con los tuyos y leer fabricante y MAC.">
+<link rel="canonical" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/">
+<link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/">
+<link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-tell-if-someone-is-stealing-my-wifi/">
+<link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/">
+<meta name="theme-color" content="#0a0f1a">
+<link rel="icon" href="/assets/icono.png" type="image/png">
+<link rel="stylesheet" href="/assets/guia.css">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_LA">
+<meta property="og:title" content="Cómo saber si te roban el WiFi: la prueba que sirve">
+<meta property="og:description" content="Las señales que casi nadie interpreta bien y la prueba que sí demuestra si alguien está usando tu WiFi: contar dispositivos, cuadrarlos con los tuyos y leer fabricante y MAC.">
+<meta property="og:image" content="https://wifimonitor.app/assets/captura-dispositivos.jpg">
+<meta property="og:url" content="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cómo saber si te roban el WiFi: la prueba que sirve">
+<meta name="twitter:description" content="Las señales que casi nadie interpreta bien y la prueba que sí demuestra si alguien está usando tu WiFi: contar dispositivos, cuadrarlos con los tuyos y leer fabricante y MAC.">
+<meta name="twitter:image" content="https://wifimonitor.app/assets/captura-dispositivos.jpg">
+
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Cómo saber si te roban el WiFi",
+  "description": "Las señales que casi nadie interpreta bien y la prueba que sí demuestra si alguien está usando tu WiFi: contar dispositivos, cuadrarlos con los tuyos y leer fabricante y MAC.",
+  "inLanguage": "es",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "author": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "mainEntityOfPage": {
+   "@type": "WebPage",
+   "@id": "https://wifimonitor.app/como-saber-si-me-roban-el-wifi/"
+  },
+  "image": "https://wifimonitor.app/assets/captura-dispositivos.jpg",
+  "about": {
+   "@type": "SoftwareApplication",
+   "name": "WiFi Monitor",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Windows 10, Windows 11"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "WiFi Monitor",
+    "item": "https://wifimonitor.app/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Cómo saber si te roban el WiFi",
+    "item": "https://wifimonitor.app/como-saber-si-me-roban-el-wifi/"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "¿Cómo sé si alguien está usando mi wifi sin entrar al router?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Con un escaneo de la red local desde una PC conectada a ella. El escaneo no necesita credenciales del módem: obtiene los equipos que responden en la red, con su IP, MAC y fabricante, y con eso puedes cuadrar la lista contra lo que tienes en casa."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "¿El wifi lento es señal de que me roban?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No necesariamente, y en la mayoría de los casos no lo es. Las causas más frecuentes son saturación del canal de 2,4 GHz, un módem viejo, el plan contratado, el adaptador de la PC o descargas que corren de fondo. La lentitud solo se confirma como robo cuando además aparece un equipo que no es tuyo."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "¿Puedo saber si me roban el wifi desde el celular?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Puedes intentarlo, pero iOS limita el escaneo de red local y las apps de Android muestran menos de lo que hay. Para cuadrar un inventario completo, una PC con Windows es mejor herramienta: ve todos los equipos y el fabricante de cada uno."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "¿Cambiar la contraseña del wifi saca al intruso?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Sí, al cambiar la clave todos los equipos se desconectan y el intruso tendría que volver a entrar. Hazlo en WPA2 o WPA3, desactiva WPS y cambia también la clave de administración del router si sigue la de fábrica."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "¿Qué es la MAC aleatoria y por qué me confunde?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Es una función de privacidad de iOS y Android que cambia la dirección MAC según la red. Como el fabricante se deduce de la MAC, un teléfono puede aparecer como un equipo desconocido o con fabricante genérico. No es un intruso: es tu propio celular con otra identidad."
+    }
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icono.png" alt="">WiFi Monitor</a>
+    <div class="hdr-r">
+      <a class="idioma" href="/en/how-to-tell-if-someone-is-stealing-my-wifi/" hreflang="en">EN</a>
+      <a class="btn sm" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener"><span class="long">Instalar gratis desde la Store</span><span class="short">Store</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <article>
+      <nav class="crumbs" aria-label="Ruta"><a href="/">WiFi Monitor</a><span>›</span>Guías<span>›</span>Cómo saber si te roban el WiFi</nav>
+      <h1>Cómo saber si te roban el WiFi</h1>
+      <p class="lead">El wifi lento no prueba nada. La única forma de saber si alguien más está usando tu red es cuadrar la lista de dispositivos conectados con los aparatos que tú tienes. Aquí está cómo hacerlo sin adivinar.</p>
+      <p class="meta">Actualizado: diciembre de 2026 · 6 min</p>
+      <div class="answer"><p><b>En corto:</b> no te fíes de la velocidad. Cuenta los equipos conectados y compáralos con los que hay en tu casa. Si después de apagar todos los tuyos sigue apareciendo uno, ese es el que sobra.</p>
+<p>El dato que permite identificarlo es el <b>fabricante</b> del adaptador de red, seguido de la MAC. El nombre que muestra el módem casi nunca sirve, y la lentitud del wifi tiene al menos cinco causas más frecuentes que un vecino conectado.</p></div>
+      
+<h2>Lo que no demuestra que te estén robando el WiFi</h2>
+<p>Antes de gastar la tarde cambiando contraseñas, descarta estos cuatro «síntomas» que no significan nada por sí solos:</p>
+<ul>
+  <li><strong>«Va lento».</strong> Casi siempre es saturación: el canal de 2,4 GHz está compartido con los routers de media cuadra, y a las 8 de la noche todo el mundo está conectado. También puede ser el plan contratado, el módem, el adaptador de la PC o una actualización de Windows descargándose… en tu propio equipo.</li>
+  <li><strong>«La lucecita del router parpadea mucho».</strong> Parpadea cuando hay tráfico, y el tráfico lo genera tu televisor en streaming, tu celular sincronizando fotos y la consola bajando un parche.</li>
+  <li><strong>«Mi vecino es sospechoso».</strong> No es un dato técnico.</li>
+  <li><strong>«La app del celular dice que hay un intruso».</strong> Muchas de esas apps marcan como intruso cualquier equipo con MAC aleatoria, que suele ser tu propio teléfono.</li>
+</ul>
+<p>Ninguno de esos indicios distingue entre «mi red está saturada» y «hay alguien más». La lista de dispositivos sí.</p>
+
+<h2>La prueba que sí sirve: cuadrar el inventario</h2>
+<p>Es un ejercicio de contabilidad, no de informática. Se hace en cinco minutos y el resultado es binario: o todos los aparatos de la lista son tuyos, o hay uno que no.</p>
+<div class="steps">
+  <div class="step"><b class="n">1</b><div><h3>Haz el inventario de tu casa</h3><p>Apunta todo lo que se conecta al wifi: celulares, portátiles, televisores, consolas, tablets, impresoras, cámaras, altavoces, bombillas y enchufes inteligentes. Incluye lo que está apagado pero conectado.</p></div></div>
+  <div class="step"><b class="n">2</b><div><h3>Escanea la red y cuenta</h3><p>Desde una PC con Windows conectada a esa red, abre WiFi Monitor y mira la lista. Te dará fabricante, IP y MAC de cada equipo.</p></div></div>
+  <div class="step"><b class="n">3</b><div><h3>Empareja fila por fila</h3><p>Marca los que reconoces. Los que queden sin dueño son los candidatos. Ojo con los repetidores y los PLC con wifi: cuentan como equipo y casi siempre se olvidan.</p></div></div>
+  <div class="step"><b class="n">4</b><div><h3>Confirma apagando</h3><p>Un candidato que no logras ubicar: apaga aparatos hasta que desaparezca de la lista. Cuando desaparezca, ya sabes qué era.</p></div></div>
+</div>
+
+<h2>Cómo leer la lista sin equivocarte</h2>
+<table>
+  <tr><th>Lo que ves</th><th>Qué suele ser</th><th>Qué hacer</th></tr>
+  <tr><td><b>Fabricante conocido</b> (Samsung, LG, Apple, HP)</td><td>Un aparato de la casa</td><td>Emparejarlo en el inventario</td></tr>
+  <tr><td><b>Espressif, Tuya, Shelly, Sonoff</b></td><td>Domótica: bombillas, enchufes, sensores</td><td>Revisar qué enchufe o bombilla es</td></tr>
+  <tr><td><b>MAC aleatoria / fabricante genérico</b></td><td>Muy probablemente un celular tuyo</td><td>Revisar «MAC privada» en el celular</td></tr>
+  <tr><td><b>Nombre tipo «DESKTOP-4KP91»</b></td><td>Una PC con Windows</td><td>Es el nombre que le puso Windows al instalarse</td></tr>
+  <tr><td><b>Dos filas con el mismo fabricante</b></td><td>Puede ser un equipo con dos interfaces (wifi y cable)</td><td>Comparar MAC antes de contar dos aparatos</td></tr>
+</table>
+<p>Un detalle que ahorra sustos: la <strong>MAC aleatoria</strong> que usan iOS y Android por defecto hace que un mismo teléfono pueda aparecer con identidad distinta según la red, o incluso cambiar con el tiempo. Si te sobra exactamente un equipo y en la casa hay un iPhone, ese es el primer sospechoso.</p>
+
+<h2>Si el que sobra no es tuyo, esto es lo que hay que hacer</h2>
+<ol>
+  <li><strong>Anota su MAC.</strong> Es el único identificador estable. Con ella lo puedes reconocer si vuelve.</li>
+  <li><strong>Cambia la clave del wifi</strong> en el módem, en WPA2 o WPA3. Al cambiar la clave, todos los equipos se desconectan, incluidos los tuyos: ten a mano el resto de aparatos para reconectarlos.</li>
+  <li><strong>Desactiva WPS.</strong> Ese botón de emparejar permite entrar sin escribir la clave y muchos routers lo traen activado de fábrica.</li>
+  <li><strong>Cambia también la clave de administración del router</strong> si nunca lo has hecho. Muchos módems de operador vienen con la de fábrica, escrita en una etiqueta.</li>
+  <li><strong>Considera una red de invitados</strong> para visitas y para los aparatos de domótica baratos, que son los que peor se actualizan.</li>
+  <li><strong>Bloquéalo por MAC</strong> en el módem si vuelve a aparecer. No es infalible, pero encarece la entrada.</li>
+</ol>
+<p>Y una advertencia sobre el orden: si cambias la clave antes de identificar el equipo, pierdes la posibilidad de confirmar cuál era. Identifica primero, corta después.</p>
+
+<h2>Lo que la app hace aquí, exactamente</h2>
+<p>La parte gratuita cubre la prueba completa: ver todos los equipos conectados con fabricante, IP y MAC, el resumen por tipo y el test de velocidad para descartar que el problema sea tu conexión y no un intruso.</p>
+<p>La parte de pago —un solo pago de USD 1,99 desde la propia app— añade lo que evita repetir este ejercicio cada mes: una <strong>lista blanca</strong> con los aparatos que son tuyos, de modo que cualquiera que aparezca fuera de ella quede marcado en la app, un <strong>historial de 7 días</strong> del tráfico de tu conexión y <strong>alertas</strong> que tú decides activar.</p>
+<p>Los avisos llegan con la app abierta: es una app de escritorio, no un servicio que vigile la red con la ventana cerrada. Si quieres vigilancia permanente sin tener la app abierta, hoy no existe en este producto, y conviene saberlo antes de comprarlo.</p>
+
+<div class="honest">
+  <p><b>Lo que no puede hacer ninguna app de escritorio:</b> decirte el nombre o la cara de quien está conectado. La red identifica adaptadores, no personas. Tampoco bloquear el aparato por ti: el bloqueo se hace en el módem, y la app solo te dice cuál es para que lo bloquees tú.</p>
+</div>
+
+      
+
+      <div class="cta-band">
+        <h2>Compruébalo en tu propia red</h2>
+        <p>WiFi Monitor hace este escaneo en Windows y te dice el fabricante, la IP y la MAC de cada aparato conectado. Es gratis y sin registro; Intrusos, Historial y Alertas se desbloquean una sola vez por USD 1,99.</p>
+        <a class="btn" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener">Descargar gratis en Microsoft Store</a>
+        <p class="note">Windows 10 y 11 · La app no bloquea dispositivos ni entra a tu módem: identifica cada equipo para que tú decidas.</p>
+      </div>
+
+      <section class="rel">
+        <h2>Sigue leyendo</h2>
+        <ul>
+          <li><a href="/quien-esta-conectado-a-mi-wifi/">¿Quién está conectado a mi WiFi? Cómo verlo desde tu PC</a></li>
+<li><a href="/wifi-lento-en-mi-pc/">WiFi lento solo en mi PC: cómo saber si es la red o el equipo</a></li>
+          <li><a href="/">Todas las funciones de la app</a></li>
+        </ul>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>WiFi Monitor es un producto independiente. Microsoft, Windows y Microsoft Store son marcas registradas de Microsoft Corporation.</p>
+    <p>© 2026 WiFi Monitor · <a href="/privacidad/">Privacidad</a> · <a href="mailto:hola@wifimonitor.app">Contacto</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

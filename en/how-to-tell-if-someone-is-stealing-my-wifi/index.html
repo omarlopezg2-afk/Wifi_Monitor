@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to tell if someone is stealing your WiFi</title>
+<meta name="description" content="The signals that prove nothing, and the one test that does: count the devices on your network, match them against what you own, and read the manufacturer and MAC of whatever is left over.">
+<link rel="canonical" href="https://wifimonitor.app/en/how-to-tell-if-someone-is-stealing-my-wifi/">
+<link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/">
+<link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-tell-if-someone-is-stealing-my-wifi/">
+<link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-saber-si-me-roban-el-wifi/">
+<meta name="theme-color" content="#0a0f1a">
+<link rel="icon" href="/assets/icono.png" type="image/png">
+<link rel="stylesheet" href="/assets/guia.css">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to tell if someone is stealing your WiFi">
+<meta property="og:description" content="The signals that prove nothing, and the one test that does: count the devices on your network, match them against what you own, and read the manufacturer and MAC of whatever is left over.">
+<meta property="og:image" content="https://wifimonitor.app/assets/captura-dispositivos.jpg">
+<meta property="og:url" content="https://wifimonitor.app/en/how-to-tell-if-someone-is-stealing-my-wifi/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to tell if someone is stealing your WiFi">
+<meta name="twitter:description" content="The signals that prove nothing, and the one test that does: count the devices on your network, match them against what you own, and read the manufacturer and MAC of whatever is left over.">
+<meta name="twitter:image" content="https://wifimonitor.app/assets/captura-dispositivos.jpg">
+
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to tell if someone is stealing your WiFi",
+  "description": "The signals that prove nothing, and the one test that does: count the devices on your network, match them against what you own, and read the manufacturer and MAC of whatever is left over.",
+  "inLanguage": "en",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "author": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "mainEntityOfPage": {
+   "@type": "WebPage",
+   "@id": "https://wifimonitor.app/en/how-to-tell-if-someone-is-stealing-my-wifi/"
+  },
+  "image": "https://wifimonitor.app/assets/captura-dispositivos.jpg",
+  "about": {
+   "@type": "SoftwareApplication",
+   "name": "WiFi Monitor",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Windows 10, Windows 11"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "WiFi Monitor",
+    "item": "https://wifimonitor.app/en/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "How to tell if someone is stealing your WiFi",
+    "item": "https://wifimonitor.app/en/how-to-tell-if-someone-is-stealing-my-wifi/"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "How can I tell if someone is using my WiFi without logging into the router?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "With a local network scan from a PC connected to that network. It doesn't need router credentials: it collects the devices that answer on the network with their IP, MAC and manufacturer, which is enough to reconcile the list against what you own."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Is slow WiFi a sign someone is stealing it?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Not necessarily, and usually not. The common causes are a congested 2.4 GHz channel, an old router, your plan, your laptop's adapter or background downloads. Slowness only points to theft when a device you can't account for also shows up."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does changing the WiFi password kick the intruder off?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes — everyone disconnects, so an intruder would have to get back in. Use WPA2 or WPA3, turn WPS off, and change the router's admin password if it's still the factory default."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What is a randomized MAC and why does it confuse the count?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "It's a privacy feature in iOS and Android that changes the MAC per network. Since the manufacturer is derived from the MAC, a phone can appear as an unknown device or a generic vendor. It isn't an intruder: it's your own phone under a different identity."
+    }
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="/en/"><img src="/assets/icono.png" alt="">WiFi Monitor</a>
+    <div class="hdr-r">
+      <a class="idioma" href="/como-saber-si-me-roban-el-wifi/" hreflang="es">ES</a>
+      <a class="btn sm" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener"><span class="long">Get it free from the Store</span><span class="short">Store</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <article>
+      <nav class="crumbs" aria-label="Ruta"><a href="/en/">WiFi Monitor</a><span>›</span>Guides<span>›</span>How to tell if someone is stealing your WiFi</nav>
+      <h1>How to tell if someone is stealing your WiFi</h1>
+      <p class="lead">Slow WiFi proves nothing. The only way to know whether someone else is on your network is to reconcile the device list against the devices you actually own. Here's how to do that in five minutes.</p>
+      <p class="meta">Updated: December 2026 · 6 min</p>
+      <div class="answer"><p><b>Short answer:</b> don't trust speed. Count the devices on the network and match them against what's in your house. If one is still there after you've switched off everything you own, that's the one.</p>
+<p>The field that identifies it is the adapter's <b>manufacturer</b>, followed by the MAC. The name your router shows is almost never useful, and slow WiFi has at least five causes more common than a neighbor on your network.</p></div>
+      
+<h2>What does not prove someone is stealing your WiFi</h2>
+<ul>
+  <li><strong>"It's slow."</strong> Usually saturation: the 2.4 GHz band is shared with every router on the block, and 8 pm is when everyone is online. It can also be your plan, your router, your laptop's adapter or a Windows update downloading on your own machine.</li>
+  <li><strong>"The router light blinks a lot."</strong> It blinks when there's traffic, and your TV streaming and your phone syncing photos are traffic.</li>
+  <li><strong>"My neighbor seems sketchy."</strong> Not a technical signal.</li>
+  <li><strong>"An app on my phone found an intruder."</strong> Many of those apps flag any device with a randomized MAC, which is usually your own phone.</li>
+</ul>
+<p>None of that separates "my network is congested" from "someone else is on it". The device list does.</p>
+
+<h2>The test that does work: reconcile the inventory</h2>
+<div class="steps">
+  <div class="step"><b class="n">1</b><div><h3>Inventory your house</h3><p>Write down everything that uses the WiFi: phones, laptops, TVs, consoles, tablets, printer, cameras, speakers, bulbs, smart plugs. Include the things that are off but still connected.</p></div></div>
+  <div class="step"><b class="n">2</b><div><h3>Scan and count</h3><p>From a Windows PC on that network, open WiFi Monitor and read the list. You get manufacturer, IP and MAC for each device.</p></div></div>
+  <div class="step"><b class="n">3</b><div><h3>Match row by row</h3><p>Tick off what you recognize. Whatever is left without an owner is a candidate. Watch out for extenders and powerline adapters with WiFi: they count as devices and are always forgotten.</p></div></div>
+  <div class="step"><b class="n">4</b><div><h3>Confirm by switching things off</h3><p>Take a candidate you can't place and power down devices until it disappears from the list. When it disappears, you know what it was.</p></div></div>
+</div>
+
+<h2>How to read the list without fooling yourself</h2>
+<table>
+  <tr><th>What you see</th><th>What it usually is</th><th>What to do</th></tr>
+  <tr><td><b>A known brand</b> (Samsung, LG, Apple, HP)</td><td>A device you own</td><td>Match it in the inventory</td></tr>
+  <tr><td><b>Espressif, Tuya, Shelly, Sonoff</b></td><td>Smart home: bulbs, plugs, sensors</td><td>Find which bulb or plug it is</td></tr>
+  <tr><td><b>Randomized MAC / generic vendor</b></td><td>Most likely one of your phones</td><td>Check "Private WiFi Address" on the phone</td></tr>
+  <tr><td><b>A name like "DESKTOP-4KP91"</b></td><td>A Windows PC</td><td>That's the name Windows gave itself at install</td></tr>
+</table>
+<p>One detail that saves you a scare: iOS and Android randomize MAC addresses by default, so the same phone can appear under a different identity per network, or change over time. If you're exactly one device over and there's an iPhone in the house, look there first.</p>
+
+<h2>If the extra device isn't yours</h2>
+<ol>
+  <li><strong>Write down its MAC.</strong> It's the only stable identifier, and it's how you'll recognize it if it comes back.</li>
+  <li><strong>Change the WiFi password</strong> on the router, using WPA2 or WPA3. Everyone disconnects, including your own devices, so have them ready to reconnect.</li>
+  <li><strong>Turn off WPS.</strong> That pairing button lets people in without the password, and plenty of routers ship with it enabled.</li>
+  <li><strong>Change the router's admin password</strong> if it's still the factory one printed on the sticker.</li>
+  <li><strong>Block it by MAC</strong> if it returns. Not perfect, but it raises the cost.</li>
+</ol>
+<p>And the order matters: if you change the password before identifying the device, you lose the chance to confirm which one it was. Identify first, cut second.</p>
+
+<h2>What the app does here, exactly</h2>
+<p>The free tier covers the whole test: every connected device with manufacturer, IP and MAC, the summary by type, and the speed test to rule out your connection instead of an intruder.</p>
+<p>The paid part — a one-time USD 1.99 inside the app — adds what stops you from repeating this exercise every month: a <strong>whitelist</strong> of the devices you own, so anything outside it gets flagged; a <strong>7-day history</strong> of your connection's traffic; and <strong>alerts</strong> you choose to turn on.</p>
+<p>Alerts arrive while the app is open: it's a desktop app, not a background service watching the network with the window closed. If you need 24/7 monitoring without the app running, this product doesn't do that today, and you should know before buying.</p>
+
+<div class="honest">
+  <p><b>What no desktop app can do:</b> tell you the name or face of the person connected. The network identifies adapters, not people. It also won't block the device for you — blocking happens in the router, and the app's job is to tell you which device to block.</p>
+</div>
+
+      
+
+      <div class="cta-band">
+        <h2>Check it on your own network</h2>
+        <p>WiFi Monitor runs this scan on Windows and shows the manufacturer, IP and MAC of every connected device. It is free and needs no account; Intruders, History and Alerts unlock once for USD 1.99.</p>
+        <a class="btn" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener">Download free from Microsoft Store</a>
+        <p class="note">Windows 10 and 11 · The app does not block devices or touch your router: it identifies each device so you can decide.</p>
+      </div>
+
+      <section class="rel">
+        <h2>Keep reading</h2>
+        <ul>
+          <li><a href="/en/who-is-connected-to-my-wifi-from-pc/">Who is connected to my WiFi? See it from your PC</a></li>
+<li><a href="/en/wifi-slow-on-my-pc/">WiFi slow on my PC: the network or the machine?</a></li>
+          <li><a href="/en/">Everything the app does</a></li>
+        </ul>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>WiFi Monitor is an independent product. Microsoft, Windows and Microsoft Store are trademarks of Microsoft Corporation.</p>
+    <p>© 2026 WiFi Monitor · <a href="/privacidad/#en">Privacy</a> · <a href="mailto:hola@wifimonitor.app">Contact</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
