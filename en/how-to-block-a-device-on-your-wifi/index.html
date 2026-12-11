@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to block a device on your WiFi (from the router)</title>
+<meta name="description" content="Blocking a device happens in the router, not in an app. The three methods that exist, how to get in, which one actually works, and why MAC filtering is weaker than it looks.">
+<link rel="canonical" href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/">
+<link rel="alternate" hreflang="es" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/">
+<link rel="alternate" hreflang="en" href="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/">
+<link rel="alternate" hreflang="x-default" href="https://wifimonitor.app/como-bloquear-dispositivos-en-el-router/">
+<meta name="theme-color" content="#0a0f1a">
+<link rel="icon" href="/assets/icono.png" type="image/png">
+<link rel="stylesheet" href="/assets/guia.css">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to block a device on your WiFi (from the router)">
+<meta property="og:description" content="Blocking a device happens in the router, not in an app. The three methods that exist, how to get in, which one actually works, and why MAC filtering is weaker than it looks.">
+<meta property="og:image" content="https://wifimonitor.app/assets/captura-dispositivos.jpg">
+<meta property="og:url" content="https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to block a device on your WiFi (from the router)">
+<meta name="twitter:description" content="Blocking a device happens in the router, not in an app. The three methods that exist, how to get in, which one actually works, and why MAC filtering is weaker than it looks.">
+<meta name="twitter:image" content="https://wifimonitor.app/assets/captura-dispositivos.jpg">
+
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to block a device on your WiFi",
+  "description": "Blocking a device happens in the router, not in an app. The three methods that exist, how to get in, which one actually works, and why MAC filtering is weaker than it looks.",
+  "inLanguage": "en",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "author": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "WiFi Monitor",
+   "url": "https://wifimonitor.app/"
+  },
+  "mainEntityOfPage": {
+   "@type": "WebPage",
+   "@id": "https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/"
+  },
+  "image": "https://wifimonitor.app/assets/captura-dispositivos.jpg",
+  "about": {
+   "@type": "SoftwareApplication",
+   "name": "WiFi Monitor",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Windows 10, Windows 11"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "WiFi Monitor",
+    "item": "https://wifimonitor.app/en/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "How to block a device on your WiFi",
+    "item": "https://wifimonitor.app/en/how-to-block-a-device-on-your-wifi/"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Can I block a device from my phone?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "You can open the router's admin page in your phone's browser and do exactly the same thing, if you know the address and the admin credentials. Apps that promise to \"block devices from your phone\" are really just opening that page for you."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does MAC blocking work against an intruder?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Barely, and not for long. A MAC address can be spoofed in two minutes, and modern phones rotate theirs for privacy. It's fine for managing your own devices, but against an intruder the effective move is changing the password and using WPA3."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Why can't I find MAC filtering on my router?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Because many ISP gateways ship with a trimmed interface that doesn't include it. Your options are asking the provider for admin credentials, or putting your own router behind theirs in bridge mode and managing it there."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Is a whitelist more secure than a blacklist?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes, because only approved devices connect — but it's inconvenient. Every guest and every new device needs to be added by hand. In a home with fifteen devices and regular visitors, it ends up being more work than benefit."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What's the difference between blocking and parental controls?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Blocking stops a device from joining the network. Parental controls let it join but cut internet access at certain hours or to certain sites. For an intruder the second is useless: they're still on your network."
+    }
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="/en/"><img src="/assets/icono.png" alt="">WiFi Monitor</a>
+    <div class="hdr-r">
+      <a class="idioma" href="/como-bloquear-dispositivos-en-el-router/" hreflang="es">ES</a>
+      <a class="btn sm" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener"><span class="long">Get it free from the Store</span><span class="short">Store</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <article>
+      <nav class="crumbs" aria-label="Ruta"><a href="/en/">WiFi Monitor</a><span>›</span>Guides<span>›</span>How to block a device on your WiFi</nav>
+      <h1>How to block a device on your WiFi</h1>
+      <p class="lead">Blocking lives in the router — not in an app, not on your phone. Here are the three methods that exist, which one fits each case, and why two of them give you a false sense of security.</p>
+      <p class="meta">Updated: December 2026 · 7 min</p>
+      <div class="answer"><p><b>Short answer:</b> there are three ways to block a device: a <b>MAC blacklist</b> (block one specific address), a <b>MAC whitelist</b> (only approved addresses get in) and <b>parental or schedule controls</b> (cut access at set hours). All three are configured on the router's admin page.</p>
+<p>The most used one, the blacklist, is also the weakest: MAC addresses can be spoofed, and modern phones change theirs on their own. The only thing that really cuts access is <b>changing the password and using WPA3</b>. Blocking is household administration, not a lock.</p></div>
+      
+<figure>
+  <img src="/assets/captura-dispositivos.jpg" alt="Connected devices with their MAC address and manufacturer" loading="lazy">
+  <figcaption>Before you block anything you need the field that identifies a device: its MAC address.</figcaption>
+</figure>
+
+<h2>Step 0: identify what you're going to block</h2>
+<p>You don't block "a device" — you block a <strong>MAC address</strong>. That's the most common mistake here, and the one that ends with somebody locking out their own TV.</p>
+<p>You need two things: the device's MAC and certainty about which device it is. The fast way to get both is a local network scan from a PC on that network, which returns manufacturer, IP and MAC for every connected device.</p>
+<p>Two warnings before you continue:</p>
+<ul>
+  <li><strong>The IP address is useless</strong> as an identifier: the router reassigns it, and you'll end up blocking something else.</li>
+  <li><strong>A phone's MAC can change</strong> because of the privacy feature in iOS and Android. Block an iPhone's MAC and it will likely come back with a new identity. Blocking a phone by MAC rarely lasts more than a day.</li>
+</ul>
+
+<h2>Getting into the router's admin page</h2>
+<div class="steps">
+  <div class="step"><b class="n">1</b><div><h3>Find the default gateway</h3><p>On Windows, open Command Prompt and run <code>ipconfig</code>. Look for "Default Gateway": something like <code>192.168.0.1</code>, <code>192.168.1.1</code> or <code>192.168.100.1</code>. That's the router.</p></div></div>
+  <div class="step"><b class="n">2</b><div><h3>Open it in a browser</h3><p>Type that address into the address bar. It will ask for an admin username and password — not your WiFi password. They're usually printed on the router's sticker.</p></div></div>
+  <div class="step"><b class="n">3</b><div><h3>Find the access control section</h3><p>Depending on the brand it's called "MAC Filtering", "Access Control", "Block List" or "Parental Controls", usually under WiFi, Network or Security.</p></div></div>
+</div>
+<p>If the router came from your ISP, the option may not exist or may be hidden: plenty of fiber gateways ship with a deliberately trimmed interface. In that case, either ask the provider for admin credentials or put your own router behind it in bridge mode. That second option is what I'd recommend if you plan to actually manage the network.</p>
+
+<h2>The three methods, compared</h2>
+<table>
+  <tr><th>Method</th><th>What it does</th><th>When it fits</th><th>Weakness</th></tr>
+  <tr><td><b>MAC blacklist</b></td><td>Bans one specific address</td><td>Kicking out a device you've already identified</td><td>The MAC can be spoofed, and phones rotate theirs on their own</td></tr>
+  <tr><td><b>MAC whitelist</b></td><td>Only approved addresses connect</td><td>Small, stable network with no guests</td><td>Tedious to maintain; change devices and you lock yourself out</td></tr>
+  <tr><td><b>Parental / schedule</b></td><td>Cuts access by time window or profile</td><td>Managing usage at home, not fending off an intruder</td><td>Doesn't stop the connection, only the internet at certain hours</td></tr>
+</table>
+<p>The practical conclusion: MAC blocking is a <strong>household admin tool</strong>, not security. For an actual intruder, something else works (next section).</p>
+
+<h2>What actually cuts access</h2>
+<ol>
+  <li><strong>Change the WiFi password</strong> and pick WPA2 or WPA3. Everyone disconnects, including the intruder, and needs the new password.</li>
+  <li><strong>Turn WPS off.</strong> It's the pairing button; it lets people in without the password, and many routers ship with it on.</li>
+  <li><strong>Change the router's admin password.</strong> If it's still the sticker default, anyone who was ever in your house could have left a rule open.</li>
+  <li><strong>Use the guest network</strong> for visitors and cheap smart-home gear, with client isolation on. Then anything compromised can't see your main network.</li>
+  <li><strong>Update the router firmware.</strong> An eight-year-old gateway with known vulnerabilities isn't fixed by block lists.</li>
+</ol>
+<p>If you only do one thing on this list, change the password. It's the only step that invalidates access somebody already had.</p>
+
+<h2>The right order when you suspect an intruder</h2>
+<ol>
+  <li>Identify the device and write down its MAC — change the password first and you lose the chance to confirm which one it was.</li>
+  <li>Reconcile the inventory: switch your own devices off one at a time until the row disappears.</li>
+  <li>If the leftover isn't yours, change the password and disable WPS.</li>
+  <li>Block it by MAC only if it comes back after the password change. At that point it makes sense: you know it's persistent.</li>
+</ol>
+
+<div class="honest">
+  <p><b>What WiFi Monitor does and doesn't do:</b> it identifies every connected device with manufacturer, IP and MAC, and the full version (USD 1.99 once) keeps a whitelist of your devices so anything outside it gets flagged. It <b>does not block anything</b>: it doesn't log into the router or change its settings. Blocking happens where it always did — on the router, using the MAC the app gives you. It's a Windows 10 and 11 app, not a phone app.</p>
+</div>
+
+      
+
+      <div class="cta-band">
+        <h2>Check it on your own network</h2>
+        <p>WiFi Monitor runs this scan on Windows and shows the manufacturer, IP and MAC of every connected device. It is free and needs no account; Intruders, History and Alerts unlock once for USD 1.99.</p>
+        <a class="btn" href="https://apps.microsoft.com/detail/9p51j5mn0dgm" rel="noopener">Download free from Microsoft Store</a>
+        <p class="note">Windows 10 and 11 · The app does not block devices or touch your router: it identifies each device so you can decide.</p>
+      </div>
+
+      <section class="rel">
+        <h2>Keep reading</h2>
+        <ul>
+          <li><a href="/en/who-is-connected-to-my-wifi-from-pc/">Who is connected to my WiFi? See it from your PC</a></li>
+<li><a href="/en/how-to-tell-if-someone-is-stealing-my-wifi/">How to tell if someone is stealing your WiFi</a></li>
+          <li><a href="/en/">Everything the app does</a></li>
+        </ul>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>WiFi Monitor is an independent product. Microsoft, Windows and Microsoft Store are trademarks of Microsoft Corporation.</p>
+    <p>© 2026 WiFi Monitor · <a href="/privacidad/#en">Privacy</a> · <a href="mailto:hola@wifimonitor.app">Contact</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
